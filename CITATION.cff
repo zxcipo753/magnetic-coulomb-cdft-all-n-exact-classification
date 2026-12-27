@@ -1,7 +1,12 @@
 cff-version: 1.2.0
 type: software
+version: "v2.0.0"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25681234"
+    description: "Zenodo concept DOI for all versions"
 message: "Please cite the manuscript and accompanying verification code when using this work."
-title: "The fields compatible with a Coulomb density and a paramagnetic current"
+title: "Compatible magnetic fields in orbital and Pauli–Zeeman Coulomb systems"
 authors:
   - family-names: "Wu"
     given-names: "Peiwei"
@@ -17,3 +22,4 @@ keywords:
   - "magnetic inverse problems"
   - "Sobolev capacity"
   - "angular momentum"
+  - "Pauli–Zeeman coupling"
