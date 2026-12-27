@@ -1,0 +1,1361 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{microtype}
+\usepackage[hidelinks,bookmarksnumbered]{hyperref}
+\hypersetup{pdftitle={The fields compatible with a Coulomb density and a paramagnetic current},pdfauthor={Peiwei Wu and Qian Peng}}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\clubpenalty=6000
+\widowpenalty=6000
+\theoremstyle{definition}
+\newtheorem*{classification}{Classification theorem}
+\newtheorem*{rigidity}{Transport lemma}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:#1}}
+\title{The fields compatible with a Coulomb density\\and a paramagnetic current}
+\author{Peiwei Wu \and Qian Peng\thanks{Corresponding author. \href{mailto:qianpeng@student.unimelb.edu.au}{qianpeng@student.unimelb.edu.au}.}}
+\date{December 27, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Which magnetic fields can give the same ground-state density and paramagnetic current up to gauge?
+For Coulomb systems with any finite number of electrons $N\ge 2$ and any finite passive spin multiplicity, we prove that the compatible fields form a point, a closed segment, or a solid closed ball of uniform fields centered at zero.
+The segment may consist of nonuniform fields.
+Each field determines the scalar potential up to a constant.
+We assume attained minima with finite energy means and a reference with a locally bounded vector potential, locally $L^{3/2}$ curl, and locally Rollnik scalar potential and divergence.
+The comparison allows rougher vector potentials and a class of distributional scalars.
+The proof uses the Coulomb collision expansion twice, first to identify a relative rotation and then to constrain the rotated reference.
+Angular momentum determines the endpoints.
+Smooth examples realize all three shapes at unit coupling.
+\end{abstract}
+
+\section{The classification}
+
+A uniform change of magnetic field can leave a ground state unchanged.
+Indeed, keeping $U=v+|A|^2/2$ fixed while adding a rotation to $A$ can shift the energies of angular modes without changing the minimizing vector.
+This mechanism goes back to Capelle and Vignale~\cite{CV}.
+It suggests a converse question in current-density functional theory.
+If two independent changes of field preserve the same data, can their admissible range be a planar disk?
+
+Wu and Peng~\cite[\S 7.2]{WP} proved closed convexity in rotation parameters under their common-gauge hypotheses.
+Convexity alone allows a disk.
+The additional constraint comes from comparing an occupied state with its own rotations, even when the phase relating them is initially only measurable.
+We show that two independent axes force a radial compensated scalar and rotation-invariant occupations in a common gauge.
+This gives a ball and excludes a disk.
+We first specify the data and the one-sided regularity assumptions under which this argument works.
+
+\paragraph{Orbital model.} Fix $2\le N<\infty$ and any finite positive spin multiplicity.
+The spin labels are passive.
+In atomic units, on the antisymmetric space over $\mathbb R^3$, take
+\[
+H(v,A)=\tfrac12\sum_i(p_i+A(x_i))^2+
+          \sum_i v(x_i)+\sum_{i<j}|x_i-x_j|^{-1},\qquad p_i=-i\nabla_i.
+\]
+There is no Zeeman term.
+Write $U=v+|A|^2/2$, $B=\operatorname{curl}A$, and
+\[
+\rho=N\|\psi(x,\cdot)\|^2,\qquad
+ j_p=N\,\operatorname{Im}\langle\psi(x,\cdot),\nabla_x\psi(x,\cdot)\rangle,
+ \qquad J=j_p+\rho A.
+\]
+Here $\psi$ is normalized. The inner product integrates spectators and sums all spins, with its first entry conjugated.
+Average these formulas linearly for an ensemble.
+Use the \textbf{gauge orbit} of the paramagnetic data.
+Two records agree if their densities agree a.e. and
+\begin{equation}\label{eq:1}
+j_{p,1}-j_{p,0}=\rho\nabla\chi,\qquad
+                         \chi\in W^{1,1}_{\rm loc}(\mathbb R^3;\mathbb R).
+\end{equation}
+This is invariant under independent changes $(A,\psi)\mapsto(A+\nabla h,e^{-i\sum_i h(x_i)}\psi)$ in the allowed gauges.
+For the ground records considered below, we prove that the aligning gradient in \eqref{eq:1} actually belongs to $L^3_{\rm loc}$.
+When both $j_p/\rho$ are locally integrable, \eqref{eq:1} is equivalent to equality of their distributional curls, by the Poincaré lemma on $\mathbb R^3$.
+This definition also works when these separate quotients need not be locally integrable.
+
+\textbf{Classes and minima.} All fields and scalar potentials are real.
+A reference has, in some gauge,
+\begin{equation}\label{eq:2}
+A_0\in L^\infty_{\rm loc},\quad B_0\in L^{3/2}_{\rm loc},\qquad
+ v_0,\ \operatorname{div}A_0\ \text{locally Rollnik}.
+\end{equation}
+Here $\mathcal R(V;K)^2=\iint_{K^2}|V(x)V(y)|\,|x-y|^{-2}\,dx\,dy$ is finite on bounded balls.
+This includes $L^{3/2}_{\rm loc}$ by Hardy--Littlewood--Sobolev.
+In particular \eqref{eq:2} includes arbitrary smooth magnetic fields with a vector potential, all locally Lipschitz vector potentials, and all divergence-free $B_0\in L^p_{\rm loc}$, $p>3$ (see below).
+No uniformity, symmetry or decay condition is imposed.
+The ordinary comparison class consists of all pairs satisfying
+\begin{equation}\label{eq:3}
+v_1\in L^1_{\rm loc},\qquad A_1\in L^3_{\rm loc},\qquad B_1\in L^{3/2}_{\rm loc}.
+\end{equation}
+The comparison is one-sided.
+Positivity requires a reference as specified.
+
+Use the natural integral energy on normalized locally $H^1$ states of finite magnetic kinetic energy and finite absolute scalar and pair expectations.
+Assume finite attained infima for records under comparison.
+Allow finite or countably mixed ground ensembles with finite means of those nonnegative quantities.
+Ground energies can be thresholds.
+There is no simplicity or spectral gap hypothesis.
+Every occupied vector is a minimizer by equality of the weighted mean to the infimum.
+Compact smooth tests are admissible.
+An individual eigenvector below means a finite-energy weak solution in this class, at any real eigenvalue.
+Permutation projection extends its equation to arbitrary compact smooth tests.
+These conventions also apply to the usual semibounded form realizations with this variational domain.
+Using magnetic kinetic energy permits changes of gauge growing at infinity.
+
+\begin{classification}\leavevmode\par\nopagebreak
+\textbf{1. Continuation and density.} Every nonzero eigenvector of a reference satisfying \eqref{eq:2} has spin norm positive a.e. in configuration space.
+Its marginal satisfies $\sqrt{\rho}>0$ quasi-everywhere for three-dimensional $H^1$ capacity.
+The density conclusion passes to ensembles by retaining any positive-weight term.
+The exceptional set can include a whole line at an excited energy.
+The order of vanishing is finite at every center where the projected local form constants of \S 2.1 decay at a positive power rate. These include the collision centers used below.
+In particular the order is finite at every center for $v_0,\operatorname{div}A_0\in L^p_{\rm loc}$ with $p>3/2$.
+It gives continuation from sets of positive volume without that extra bound.
+
+\textbf{2. Field sets.} Fix a reference ground record.
+Modulo constants in $v$ and gauge in $A$, the compatible potentials in \eqref{eq:3} correspond one-to-one to their magnetic fields. \textbf{The field set is a singleton, a nontrivial finite closed segment, or a solid closed ball of positive finite radius.} In the last case every field is spatially constant and the ball is centered at zero.
+In the segment case any two fields differ by a constant parallel to a single symmetry axis.
+The segment may be offset and its fields may be nonuniform.
+No disk of positive radius or other shape can occur.
+
+\textbf{3. Potentials and endpoints.} Let $o$ be the spatial median of $\rho$ and put $r=x-o$, $a_b(x)=b\times r$ and $L_b=\sum_i a_b(x_i)\cdot p_i$.
+In the segment case there is a unit axis $n$, an equivariant vector field $C$ and an invariant scalar $U$ for rotations about $(o,n)$.
+In one common gauge the entire family, with reference at $t=0$, is
+\begin{equation}\label{eq:4}
+A_t=C+t a_n,\qquad v_t=U-|A_t|^2/2,\qquad B_t=\operatorname{curl}C+2tn.
+\end{equation}
+All reference occupations in this gauge have one common integer $L_n$ eigenvalue $m$.
+Let $E$ be the reference energy and $E_k$ the infimum of its energy on normalized compact smooth sector tests with $L_n=k$.
+Then $E_m=E$ and
+\begin{equation}\label{eq:5}
+-\inf_{k>m}\frac{E_k-E}{k-m}\ \le t\le
+          \inf_{k<m}\frac{E_k-E}{m-k}.
+\end{equation}
+In the ball case the common gauge has radial $U$, the occupations are rotation invariant, and
+\begin{equation}\label{eq:6}
+A_d=a_d,\quad v_d=U-|a_d|^2/2,\quad B_d=2d,\quad
+        |d|\le R_*=\inf_{k\ge1}\frac{F_k-E}{k}.
+\end{equation}
+Here $F_k$ uses $H(U,0)$ about any axis, $F_0=E$, and $E$ is the reference energy in this normalization.
+Thus the field radius is $2R_*$.
+Constants in the scalar are always free.
+Equations \eqref{eq:4}--\eqref{eq:6} include the bottom test, even if an endpoint infimum is approached only at unbounded angular momentum.
+
+\textbf{4. Sharpness.} Each possibility occurs at unit Coulomb coupling for every $N$ and every stated spin multiplicity.
+In the two nonsingleton examples of \S 7 the endpoint limits require unbounded angular numbers. At the boundary no nonzero axial mode ties the ground energy, with axis parallel to $d$ for the ball and axis $n$ for the segment.
+In particular a nonconstant magnetic field can admit nonuniqueness.
+Within any class where two fields cannot differ by a nonzero constant, the inverse is unique.
+This applies, for example, to fields in a global finite $L^p$ space, or to potentials with representatives in $L^3+L^\infty$ (test their curls on rescaled bumps, as in \S 7).
+
+\textbf{Two further conclusions.} Three fixed real linear measurements of the physical current suffice to select a unique answer and the number three is optimal among such measurements in general (\S 7.3).
+The same classification holds when the scalar competitors also include a locally Rollnik part plus a distribution acting continuously on the kinetic form domain (\S 9).
+The record comprises the density and the gauge orbit of the paramagnetic current.
+Equality of $J$ alone does not imply \eqref{eq:1}.
+See \S 8 for the physical-current counterexamples.
+\end{classification}
+
+\textbf{Proof strategy.} At an electron collision the leading polynomial controls the first nonsmooth term.
+For the product maps of \S 3, preservation of configuration probability forces the differential to preserve the cusp term and hence lengths.
+To use this fact for a rough phase we first construct a common flow of all particles from a difference of physical currents.
+A pointwise Sobolev estimate for that difference is used before dividing by $\rho$.
+Applying this argument to two Hamiltonians restricts their difference.
+Applying it again to the reference and its rotated copy restricts the reference itself.
+This second application excludes an admissible set of affine dimension two.
+The remaining energy comparison takes place in angular momentum sectors.
+
+\textbf{Gauge regularity.} On a ball use a cutoff $\eta=1$ on a slightly larger ball.
+The potential $\operatorname{curl}(-\Delta)^{-1}(\eta B)$ is locally $W^{1,p}$ for $B\in L^p_{\rm loc}$, $1<p<\infty$, by the Laplace singular integral estimates.
+Its curl differs from $B$ by a smooth divergence-free field on the smaller ball, since $\operatorname{div}(\eta B)$ is supported away.
+Correct this difference by a smooth potential on the ball, solving also a scalar Poisson equation to make its divergence zero.
+This produces a local divergence-free representative.
+For $p=3/2$ it is locally $L^3$.
+Two such representatives differ by the gradient of a harmonic function.
+To get a global representative use nested balls.
+Given the previous smooth-divergence representative on a larger neighborhood of the closed inner ball, the difference from the next local representative is curl-free with smooth divergence there, hence a smooth gradient.
+Cut off that primitive to make the new representative agree on the inner ball.
+Exhaustion gives a single $W^{1,p}_{\rm loc}$ representative with smooth divergence.
+For $p>3$ it is locally bounded.
+Differences between $L^3_{\rm loc}$ representatives lift to real $W^{1,3}_{\rm loc}$ gauges.
+The same construction on one ball suffices whenever we use local $W^{1,3/2}$ below.
+
+\section{Collision data and positivity}
+
+We follow the collision argument of Wu and Peng~\cite[\S\S 2--5 and 7.1]{WP}.
+We give the estimates used here, including the changes needed for \eqref{eq:2}.
+In particular a bounded drift can contribute at exactly the order of the Coulomb correction.
+It cannot simply be discarded.
+
+\subsection{Continuation estimate}
+
+Let $D=3N$. The purpose of the next estimate is to control two different kinds of centers. Averaging in the center will give continuation from sets of positive volume, while a frequency-dependent estimate at prescribed centers will give finite order at the collisions needed for the trace argument.
+Twice the local eigen-equation has the form
+\[
+\mathcal L u=-\Delta u-b\cdot\nabla u-Cu=0,\qquad
+ |b|\le M,\quad |C|\le M+\sum_j V_j(P_jX)
+\]
+in bounded charts, with finitely many nonnegative locally Rollnik majorants and coisometries $P_j$ onto $\mathbb R^3$.
+Use single-particle projections and $(x_i-x_j)/\sqrt2$. The latter are coisometries, and the corresponding term of twice the Coulomb potential is $\sqrt2/|P_jX|$.
+The expansion of the magnetic square is valid in distributions by local $H^1$ approximation and the local form bound for $\operatorname{div} A_0$.
+Let $\beta(V;K)$ be the least constant in
+$\int_K V |h|^2\le\beta\int|\nabla h|^2$ for compact smooth $h$ on $\mathbb R^3$.
+Factoring through $(-\Delta)^{-1/2}$ gives the norm of the Newton kernel on $L^2(\mathbf{1}_K V\,dx)$, hence $4\pi\beta\le\mathcal R$ by Hilbert--Schmidt.
+The form estimate lifts by slicing.
+
+For $r=|X-c|$, $t=-\log r$, $\gamma=(D-2)/2$, take $\tau=\gamma+j_0+1/2\ge4$, $j_0$ a nonnegative integer, and $w=r^{\gamma-\tau}f$.
+Conjugating $-\Delta$ gives
+$r^{\gamma+2-\tau}(-\Delta)f=P_\tau w$, where
+$P_\tau=-(\partial_t-\tau)^2-\Delta_S+\gamma^2$.
+On the cylinder use the squared norm $\|w\|_X^2$ with spectral weight
+\[
+m=|(\eta^2+k^2-\tau^2)+2i\tau\eta|
+ \asymp |k^2-\tau^2|+\tau|\eta|+\eta^2,\quad k=j+\gamma
+\]
+in harmonic degree $j$ and Fourier frequency $\eta$.
+The half gap gives $m\ge\tau/2$,
+$\|P_\tau w\|_{X^*}=\|w\|_X$ and
+$\|\nabla w\|_2+\tau\|w\|_2\lesssim\sqrt\tau\|w\|_X$.
+For each projection the form $\int_{r<R} r^2 V(Pc+rP\Theta)|w|^2\,dt\,d\Theta$ is bounded by a dimensional constant times $\|w\|_X^2$ times either of
+\begin{equation}\label{eq:7}
+\sum_{h\ge0}2^h\beta(V;B(Pc,2^{-h}R)),\qquad
+ \tau\beta(V;B(Pc,R)).
+\end{equation}
+Here are details of the frequency-uniform bound.
+Localize to dyadic radial shells by translates of a fixed smooth cutoff.
+The squared norms sum boundedly by overlap for the angular and second-order time weights.
+For $|\eta|$ use the difference integral with kernel $|t-t'|^{-2}$, with the sum of squared cutoff differences bounded by $C\min(1,|t-t'|^2)$.
+Its error is $O(\tau\|w\|_2^2)$.
+Scaling each shell to $1/2<r\le1$ preserves the corresponding form constant with $V$ replaced by $s^2 V(Pc+s\,\cdot)$, $s$ the outer radius.
+The ordinary sliced estimate on the shell with an enlarged cutoff gives the second bound and the first one on $k>2\tau$ or $|\eta|>\tau$, where $m\gtrsim k^2+\eta^2$.
+
+On the remaining spectrum split into dyadic bands $l\le\max(1,|k-\tau|,|\eta|)<2l$ with $m\asymp\tau l$.
+Let $\Lambda=(-\Delta_S+\gamma^2)^{1/2}$ and
+\[
+T_l=\xi(D_t/l)\big[\xi((\Lambda-\tau)/l)+\xi((\Lambda+\tau)/l)\big],
+ \quad D_t=-i\partial_t,
+\]
+where $\xi$ is even nonnegative Schwartz, at least one on $[-2,2]$, with compact Fourier support (square a suitable smooth band-limited function).
+The multiplier is at least one on its band.
+Both $T_l$ and $T_l^2$ have kernels supported at cylinder distances $O(1/l)$ by finite propagation for the cosine of $\Lambda$ and evenness of the bracket.
+
+Write $X-c=(a,y)$ in projection coordinates and $S_a$ for evaluation at $a$ on the unit shell, retaining $L_y^2$.
+Then
+\begin{equation}\label{eq:8}
+\|S_a T_l\|^2\lesssim |a|^{-1}\tau l^2.
+\end{equation}
+Indeed restriction of a degree $j$ harmonic to an equatorial $S^{D-3}$ has squared operator norm at most $(j+\gamma)/\pi$.
+Restrict the degree projector kernel in both variables.
+The addition formula and
+$C_j^\gamma=\sum_{i\le j,\ j-i\ {\rm even}}(i+\gamma-1)C_i^{\gamma-1}/(\gamma-1)$
+turn it into $(j+\gamma)/\pi$ times the smaller-sphere projector onto these degrees.
+The coefficient identity follows by applying $1+z\partial_z/(\gamma-1)$ to the Gegenbauer generating function of order $\gamma-1$ and dividing by $1-z^2$.
+Write $\Theta=(\alpha\omega,z)$, $\alpha=\sqrt{1-|z|^2}$, $\omega=a/|a|$.
+On the fixed half great sphere $d\Sigma=dz/\alpha$, $t=-\log |a|+\log\alpha$ and $dy=r^D\alpha^2 |a|^{-3}d\Sigma\lesssim |a|^{-1}d\Sigma$.
+Fourier inversion in time and Cauchy--Schwarz cost $O(l)$ in the square, removing the variable time phase.
+At fixed $\eta$ the sum over $j$ of the squared angular multipliers times $j+1$ is $O(\tau l)$ by rapid decay.
+This proves \eqref{eq:8}.
+
+For $2^{-h-1}<|a|\le2^{-h}$ take the row operator with entries $S_aT_l/\sqrt{\tau l}$ from the direct sum of band inputs into $L^2(V\,da;L_y^2)$.
+The kernel of the row times its adjoint has operator norm at most
+$C2^h\sum_l l\,\mathbf{1}_{\{|a-a'|\le C/l\}}\lesssim 2^h/|a-a'|$
+by \eqref{eq:8}, propagation and the dyadic sum.
+The Newton bound gives a squared norm at most $C2^h\beta(V;B(0,2^{-h}))$ in scaled coordinates.
+Feed in each actual band times $\sqrt{\tau l}$ divided by its multiplier, with total squared cost $O(\|w\|_X^2)$.
+Sum in $h$ and then in radial shells.
+Bounded truncations followed by monotone convergence justify the weighted bounds.
+This proves \eqref{eq:7}.
+
+Put $\delta(c,R)=\sum_j\beta(V_j;B(P_jc,R))$.
+Absorbing \eqref{eq:7} by duality gives, for annular support $0<r<R$,
+\begin{equation}\label{eq:9}
+\|r^{-1-\tau} f\|_2\le C\tau^{-1}\|r^{1-\tau}\mathcal L f\|_2
+\end{equation}
+when $R$ plus either sum of constants in \eqref{eq:7} is sufficiently small.
+Indeed the drift costs $O(R)$ from the two spectral estimates, and bounded zeroth order terms cost $O(R^2)$.
+The $X$ gap on both sides supplies $\tau^{-1}$.
+This argument works for $H^1$ functions with $\mathcal Lf\in L^2$ since for fixed annulus and weight the conjugated equality holds in $H^{-1}$.
+
+Let $M_c(s)=\|u\|_{L^2(B(c,s))}$.
+Testing with a squared cutoff, absorbing the projected bounds and applying Sobolev gives
+$\|\nabla u\|_{2,B_s}+\|u\|_{2D/(D-2),B_s}\lesssim(s'-s)^{-1} M_c(s')$
+for $s<s'\le 2s$ locally small.
+Smallness of $\delta$ is locally uniform by absolute continuity.
+At a density point of a zero set, Hölder gives $M_c(s)=o(1)M_c(2s)$, hence decay faster than every power by iteration.
+At such a flat point cut off in \eqref{eq:9} at $a,2a$ and $R/2,3R/4$.
+The inner error $O(a^{-1-\tau}M_c(4a))$ tends to zero at each allowed weight.
+The outer error is bounded by $C R^{-1}(R/2)^{-\tau}M_c(R)$.
+Thus
+\begin{equation}\label{eq:10}
+M_c(R/4)\le C 2^{-\tau}M_c(R).
+\end{equation}
+For $c$ uniform on $B(p,\kappa R)$ with fixed $0<\kappa\le1$,
+\[
+\mathbb E\,\beta(V;B(Pc,2^{-h}R))
+   \lesssim_\kappa 2^{-3h/2}\mathcal R(V;B(Pp,2R)).
+\]
+In the squared Rollnik integral the first point lies in the random projected ball with probability $O_\kappa(2^{-3h})$, and both points must lie in the larger ball.
+Thus the expected first sum in \eqref{eq:7} is uniformly small at small scales.
+Near a density point one finds a flat center allowing every weight, giving an open zero ball by \eqref{eq:10}.
+This open zero region propagates.
+At a limit point $p$ fix a sufficiently small uniform scale $R$, and pick a zero-region point $p'$ within $R/16$.
+Starting with $B(p',s/32)$ in the zero region, $s\le R$, choose a good center there at scale $s$ with $\kappa=1/32$.
+Its zero ball of radius $s/4$ contains $B(p',s/8)$.
+Double $s$ up to $R$.
+This proves continuation by connectedness.
+
+For a nonzero solution let $D_p(s)=\log(M_p(2s)/M_p(s))$.
+For any $\sigma>0$, $D_p(s)=O_{p,\sigma}(s^{-\sigma})$.
+Indeed take a good center within $es$ of $p$ at scale $3s$, $e<1/40$.
+In \eqref{eq:9} use radial transitions on $[1/2-3e,1/2-2e]s$ and $[2-3e,2-2e]s$.
+Their $es/2$ enlargements are inside the balls at $p$ of radii $s/2,2s$.
+The gradient estimate and restoration of the cut-out mass give
+\[
+M_p(s)\le C_e\left[\left(\frac{1+e}{1/2-3e}\right)^\tau M_p(s/2)
+             +\left(\frac{1+e}{2-3e}\right)^\tau M_p(2s)\right].
+\]
+Take the first weight making the second term at most half of the left side.
+Then $D_p(s/2)\le C'_e+\theta_e D_p(s)$ with
+$\theta_e=\log((1+e)/(1/2-3e))/\log((2-3e)/(1+e))\to1$.
+Choose $\theta_e<2^\sigma$ and iterate.
+If $\delta(p,R)=O(R^\alpha)$, $\alpha>0$, flatness would give \eqref{eq:10} at $p$ with a weight comparable to a small multiple of $R^{-\alpha}$ by the second bound of \eqref{eq:7}.
+This contradicts the last estimate at $R/4,R/2$ for $\sigma<\alpha$.
+
+\subsection{The two traces with bounded magnetic drift}
+
+Use $H^1$ capacity, defined on compacts by minimizing the squared $H^1$ norm of smooth functions at least one nearby, then extended by outer capacity.
+Polar means capacity zero.
+Throughout, Sobolev functions use quasi-continuous representatives.
+The diamagnetic inequality followed by the Hilbert norm chain rule gives $u=\sqrt\rho\in H^1$.
+For a local $L^3$ vector potential the slice map $x\mapsto\psi(x,\cdot)$ lies in $H^1_{\rm loc}$ with values in the spectator Hilbert space because $\int_K |A|^2\rho<\infty$.
+These facts follow first on bounded products by the ordinary chain rule with regularized norms, then by exhaustion and weak compactness.
+The same argument works for the column of ensemble members weighted by square roots of probabilities.
+In particular at quasi-every zero of $u$ every bounded linear contraction of the slice has mean limit zero, by the precise representative theorem for $u$ and the bound by its norm.
+
+Consider $C_*=(z,z,z_3,\ldots,z_N)$ with no other coincidences.
+Truncate $V=2|v_0|+|\operatorname{div}A_0|$ on an enlarged ball.
+For $d\nu=V\,dx$, $dm(a)=d\nu(a)\int |a-b|^{-2}d\nu(b)$ is finite.
+The sum is Rollnik by positivity of the Riesz kernel and Cauchy--Schwarz.
+Its measure $m$ has finite Newton potential at quasi-every $z$.
+Indeed, any compact of positive capacity carries a nonzero positive measure of bounded Newton potential by the energy characterization of capacity in dimension three.
+Integrating against it and using Tonelli excludes an infinite potential on the whole compact.
+Use capacitability and exhaustion.
+Hence for each fixed $L$, $m(B(z,Ls))=o(s)$ and
+\begin{equation}\label{eq:11}
+\mathcal R(V;B(z,Ls))=o(\sqrt s),\qquad
+ \|\mathbf{1}_{|x|<L}s^2 V(z+sx)/|x|\|_{\dot H^{-1}}=o(\sqrt s).
+\end{equation}
+For the latter square the norm.
+The Newton energy equals
+$\frac{s}{4\pi}\iint (|a-z||b-z||a-b|)^{-1}\,d\nu(a)d\nu(b)$
+over the two small balls, bounded by $\frac{s}{2\pi}\int_{B(z,Ls)}|a-z|^{-1}dm(a)$ by the triangle inequality.
+Choose distinct typical spectator centers once for all $z$ and omit those finitely many points.
+The pair term has form bound $O(s)$ by Hardy and Cauchy--Schwarz.
+Thus \S 2.1 guarantees finite order here.
+
+Write $H=(x,y,h_3,\dots,h_N)=(x,Y)$, $d=x-y$, $w(H)=\psi(C_*+H)$, $w_s(H)=w(sH)$.
+Without a pointwise choice of $A_0(z)$,
+\begin{equation}\label{eq:12}
+\Delta w_s=2s|d|^{-1}w_s+
+ \sum_i \big[s^2 V_i(sh_i) w_s+s\,b_i(sh_i)\cdot\nabla_i w_s\big]+O(s^2)w_s.
+\end{equation}
+Here $h_1=x,h_2=y$, $V_i(h)=(2v_0-i\operatorname{div} A_0)(C_{*,i}+h)$, $b_i(h)=-2i A_0(C_{*,i}+h)$, with bounded zeroth order terms such as $|A_0|^2$ in the last remainder.
+On fixed balls the $H^{-1}$ norm of the right side is $o(\sqrt s)\|w_s\|_{H^1}$ by \eqref{eq:11}, slicing and bounded extension.
+
+We detail the harmonic approximation used twice below.
+For $g_s=g(s\,\cdot)$ set $F(s)=\|\Delta g_s\|_{H^{-1}(B_1)}$.
+Harmonic replacement costs at most $CF(s)$ in scaled $H^1$ by the Dirichlet estimate.
+For harmonic functions the scaled norm does not increase on concentric smaller balls by subharmonicity of the squared norm and gradient.
+Restriction by a factor two costs at most $2^{D/2}$ for arbitrary functions.
+Thus the scaled norms of $w$ remain bounded by the product of $1+C\sqrt s$ on dyadic scales.
+If $F(s)=O(s^\beta)$, $\beta>0$ nonintegral, then
+\begin{equation}\label{eq:13}
+g_s=\sum_{j<\beta}s^j P_j+O_{H^1}(s^\beta)
+\end{equation}
+with homogeneous harmonic $P_j$.
+Little-oh gives little-oh.
+For integral $\beta$ and $F(s)=o(s^\beta)$ one obtains distance $o(s^\beta)$ to harmonic polynomials of degree at most $\beta$, now allowed to depend on $s$.
+To see this telescope the replacements at $s_i=2^{-i}s_0$.
+Each difference has norm $O(F(s_i)+F(s_{i+1}))$ at $s_{i+1}$.
+Its physical Taylor coefficient of degree $j$ costs that bound times $Cs_{i+1}^{-j}$, summable for $j<\beta$.
+Remainders through degree $\lfloor\beta\rfloor$ at $s_k$, $k>i$, cost the same norm times $C(s_k/s_{i+1})^{\lfloor\beta\rfloor+1}$ by interior estimates, using the full norm and Taylor bound at ratio one.
+Both geometric sums, the initial smooth remainder and the final replacement error give the assertions.
+Keep the current coefficient at the integral endpoint.
+Restriction covers intermediate scales.
+
+Use \eqref{eq:13} at $1/4,3/4,5/4,\ldots$ until a nonzero coefficient occurs, by finite order.
+A final application gives on every fixed ball
+\begin{equation}\label{eq:14}
+U_s=s^{-k}w_s=P+o_{H^1}(\sqrt s),\quad
+             P\ne0\ \text{homogeneous harmonic of degree }k.
+\end{equation}
+Simultaneous exchange of the first two particles with spins negates $P$.
+There is a unique homogeneous polynomial $Q$ of degree $k$ with
+\begin{equation}\label{eq:15}
+\Delta(|d|Q)=2P/|d|.
+\end{equation}
+Indeed in normal and remaining variables $(d,(x+y)/2,h_3,\ldots)$ write $\Delta=2\Delta_d+\Delta'$.
+After multiplication by $|d|$ the map on $Q$ is
+$2|d|^2\Delta_d+4d\cdot\nabla_d+4+|d|^2\Delta'$.
+The final term raises normal degree.
+On $|d|^{2a}$ times a normal harmonic of degree $j$ the diagonal entry is $2(2a+1)(2a+2j+2)$.
+Harmonic decomposition gives invertibility.
+The distributional equality follows since normal flux through shrinking spheres vanishes.
+
+At a marginal zero as above we claim
+\begin{equation}\label{eq:16}
+P(0,Y)=Q(0,Y)=0.
+\end{equation}
+For $\Delta g=f$ on a small product and a fixed smooth compact spectator test $\phi$, the mean trace of the contraction satisfies
+\begin{equation}\label{eq:17}
+\left|\operatorname{av}_0\int g(x,Y)\phi(Y)\,dY\right|
+ \le C_\phi\|g\|_{H^1}+C\int |f(x,Y)\phi(Y)|\,|x|^{-1}\,dx\,dY
+\end{equation}
+when this integral is finite.
+Indeed the $x$ Laplacian of the contraction pairs $f$ with $\phi$ and subtracts the pairing with $\Delta_Y\phi$.
+Localize in $x$, invert by the Newton kernel and average in shrinking balls.
+The averaged kernel is bounded by $C/|x|$ and converges off zero.
+The cutoff errors are away from zero and $|x|^{-1}\in L^2_{\rm loc}$.
+
+In \eqref{eq:17} the first one-body multiplier of \eqref{eq:12} on an input $h$ costs $o(\sqrt s)\|h\|_{H^1}$ by \eqref{eq:11} on a cutoff times its spectator norm.
+For spectator multipliers use Cauchy--Schwarz in the absolute scaled potential.
+The two squared factors use the form estimate on $h$ and on a fixed spectator cutoff times the integrable weight $|x|^{-2}$ in $x$, each yielding a factor $o(\sqrt s)$ before square roots.
+The pair term costs $O(s)\|h\|_{H^1}$ by Hardy.
+The drift costs $O(s)\|h\|_{H^1}$ by Cauchy--Schwarz.
+These estimates and \eqref{eq:14} applied to $U_s-P$ prove the first trace in \eqref{eq:16}.
+
+Let $\mathcal A$ average rotations of $x$ alone.
+Harmonicity and $P(0,Y)=0$ imply $\mathcal AP=0$ by the recursion for the coefficients of $|x|^{2j}$.
+Thus every spectator source, \textbf{including its derivative term}, on $P$ vanishes after averaging.
+In unscaled coordinates the remaining source
+\[
+\mathcal A\,[V_1(x)P+b_1(x)\cdot\nabla_x P]
+\]
+is polynomial in $Y$ of degree at most $k$ with $H^{-1}$ coefficients in $x$.
+Solve $\Delta h$ equal to this source on a smaller product with $h$ polynomial in $Y$ of the same degree bound.
+Solve the coefficients by the Dirichlet inverse in $x$ in descending degree, subtracting contributions of $\Delta_Y$ from higher degrees.
+This is where the bounded drift at order $s$ is retained.
+
+For $g=\mathcal A(w-|d|Q)-h$, $s^{-k}\Delta g_s$ is now the averaged pair and one-body operators in \eqref{eq:12} on $U_s-P$ plus an $O(s^2)$ multiplier on $U_s$ inside the average.
+It is $o(s)$ both in $H^{-1}$ and in the weighted integral of \eqref{eq:17}, since the two $o(\sqrt s)$ factors multiply and averaging preserves the weight.
+By the integer case of \eqref{eq:13}, $s^{-k}g_s$ differs from a harmonic polynomial of degree at most $k+1$ by $o(s)$ in $H^1$ and by \eqref{eq:17} also in contracted mean trace.
+Choose tests annihilating all $Y$ polynomials through degree $k+1$.
+Both the harmonic polynomial and the contraction of $h_s$ disappear, the trace of $\mathcal A w_s$ is zero, and hence $s\int |y|Q(0,Y)\phi(Y)\,dY=o(s)$.
+Thus $|y|Q(0,Y)$ is polynomial locally.
+Squaring componentwise and using irreducibility of $y_1^2+y_2^2+y_3^2$ over $\mathbb C$ proves the other trace.
+
+\subsection{The dimension of the zero set}
+
+If $P,Q$ were invariant under simultaneous translations of $x,y$ in a plane of normal $n$, \eqref{eq:16} would give vanishing on $u=x\cdot n=0$.
+The even part of $P$ in $u$ has zero Cauchy data there and is harmonic, so $P$ is odd in $u$ and, by exchange, also in $b=y\cdot n$.
+Put $V=|d|^{-1}$.
+The harmonic polynomial
+$H_+=bP-|H|^2\partial_bP/(D+2k-2)$ has degree $k+1$ and vanishes on $u=0$.
+Both it and $|d|Q$ have that degree of homogeneity and Dirichlet trace zero on the hemisphere.
+Pairing their angular equations by Green's identity gives $\int_{u>0} V\operatorname{Re}\langle P,H_+\rangle=0$ on the sphere, hence also on the half-space with Gaussian weight $e^{-|H|^2}$.
+The cusp is Lipschitz on the sphere with locally square integrable source.
+
+With that Gaussian measure set $I=\int bV|P|^2$, $J'=\int(\partial_b V)|P|^2$, $K=\int V\operatorname{Re}\langle P,\partial_bP\rangle$.
+Radial integration multiplies $K$ by $(D+2k-2)/2$ when inserting $|H|^2$.
+Integration by parts in $b$ gives $K=I-J'/2$.
+Thus $0=I-K/2=I/2+J'/4$.
+But $I>0$ by reflecting $b$ across zero, and $J'>0$ since $(u-b)/|d|^3$ integrates against $|P|^2$ to zero on $u,b>0$ by exchange and is positive on $u>0,b<0$.
+This rules out the plane at every order.
+
+Stratify the remaining marginal zeros countably by $k$, a common upper bound on polynomial norm and on the $O(\sqrt s)$ error constant of \eqref{eq:14} in $L^2(B_4)$, and a common lower bound on the scale of validity.
+At $z$ in a stratum take secants $z_i-z=s_i e_i$ with $s_i\downarrow0$ and $e_i\to e$.
+Compare \eqref{eq:14} at both points at the same scale.
+After subselection $P_z(H+(e,e,0,\ldots))$ is a coefficientwise limit of homogeneous polynomials of degree $k$, so equals its top part $P_z(H)$.
+Polynomiality gives invariance along this line.
+The invertible map in \eqref{eq:15} commutes with these translations, hence so does $Q_z$.
+Two independent limiting secants would give the forbidden plane.
+Group points by a direction $e$ from a countable dense set and radius $1/j$ such that all shorter secants within the stratum project onto $e$ with at least half their length.
+Such choices exist by compactness.
+Subdivide into smaller boxes.
+Projection on the line has a Lipschitz inverse on each piece, so these sets lie on countably many Lipschitz graphs over lines.
+Each is polar by straightening with a Lipschitz shear and using a transverse logarithmic cutoff between radii $\epsilon^2,\epsilon$ with energy $O(1/|\log\epsilon|)$ on bounded portions.
+This proves part 1.
+
+For sharpness, the spinless two-particle oscillator $v=\omega^2|x|^2/2$, $\omega=1/4$, has the excited eigenvector
+\[
+e^{-\omega(|x|^2+|y|^2)/2}(x_1y_2-x_2y_1)(1+|x-y|/4).
+\]
+For the displayed polynomial of degree $k=2$ or $x_3-y_3$ of degree $k=1$, extracting Gaussian and polynomial leaves $-f''-4f'/r+\omega((3+k)f+rf')+f/r$ in $r=|x-y|$.
+At $f=1+r/4$ this equals $(4+k)\omega f$, with no flux defect at zero.
+The first density vanishes exactly on the third axis.
+The second polynomial gives a lower energy.
+This example is due to Wu and Peng~\cite[\S 11.1]{WP}.
+
+\subsection{The expansion at typical collision parameters}
+
+For almost every tuple $(z,z_3,\ldots,z_N)$ the measure $m$ above has ball mass $O(s^3)$ at each point, and each is a Lebesgue point of $A_0$.
+Use the constant phase correction $\exp(i\sum_i A_0(C_{*,i})\cdot h_i)$ in $w$.
+The scaled drift is now $s$ times a bounded function tending to zero in local $L^2$.
+Scalar form bounds are $O(s^{3/2})$.
+Applying \eqref{eq:12} to \eqref{eq:14} after subtracting $|d|Q$ gives
+$\|\Delta(w-|d|Q)_s\|_{H^{-1}}=o(s^{k+1})$.
+Here the drift on $P$ uses its polynomial gradient and the drift on $U_s-P$ uses the uniform bound.
+The integer rule in \eqref{eq:13} gives
+\begin{equation}\label{eq:18}
+\begin{aligned}
+ s^{-2k}\mu(C_*+sH)&=p(H)+s\big(q_s(H)+|d|R(H)\big)+o_{L^1}(s),\\
+ \mu&=|\psi|^2,\qquad p=|P|^2,\qquad R=2\operatorname{Re}\langle P,Q\rangle.
+ \end{aligned}
+\end{equation}
+Indeed the polynomial correction to $P$ in the normalized wave has norm $o(\sqrt s)$ by \eqref{eq:14}, so its square is $o(s)$.
+Its cross term with $P$ divided by $s$ gives $q_s$, of degree at most $2k+1$.
+Its coefficients need not stay bounded.
+Only the degree will matter.
+If $j$ is the least normal degree of $P$ at fixed center and spectators, then $P_{[j]}$ is normal harmonic and \eqref{eq:15} gives $Q_{[j]}=P_{[j]}/(2(j+1))$ with no lower terms.
+In particular
+\begin{equation}\label{eq:19}
+R_{[2j]}=p_{[2j]}/(j+1)\ne0.
+\end{equation}
+All expansions concern volume on bounded boxes.
+No restriction of an a.e. change-of-variables formula to a collision diagonal is used.
+
+\section{Transport from two physical currents}
+
+We use this lemma for the variational comparison and again for a rotated reference.
+
+\begin{rigidity}
+Let $\psi$ be a normalized eigenvector of a reference satisfying \eqref{eq:2}, with configuration probability density $\mu=|\psi|^2$ and marginal $\rho$.
+For $j=0,1$ take normalized antisymmetric states $\varphi_j$ with marginal $\rho$ and finite magnetic kinetic energy in potentials $\widetilde A_j\in L^3_{\rm loc}$ with $\operatorname{curl} \widetilde A_j\in L^{3/2}_{\rm loc}$.
+Assume that each configuration current has zero total divergence in distributions.
+The auxiliary states require no scalar potential or eigenvalue equation.
+Write $G=J[\varphi_1,\widetilde A_1]-J[\varphi_0,\widetilde A_0]$ for their physical current difference.
+Suppose $a=G/\rho$ satisfies
+\begin{equation}\label{eq:20}
+\sum_i\operatorname{div}_i(\mu\, a(x_i))=0.
+\end{equation}
+Then $a(x)=b\times(x-o)$ a.e. for a constant $b$ and the spatial median $o$ of $\rho$.
+\end{rigidity}
+
+\subsection{A pointwise estimate at the integrability endpoint}
+
+For a state $\varphi$ the configuration current in coordinate $i$ is $\operatorname{Re}\langle\varphi,(p_i+A(x_i))\varphi\rangle_{\rm spin}$, summed only over spins.
+Zero total divergence means the sum of its coordinate divergences vanishes.
+For a reference eigenvector test the full equation by $i\eta\psi$ for real smooth compact $\eta$ and take the real part, using local form continuity.
+At any minimum, even for the competitors of \S 9, vary the state by $e^{it\eta}$ after symmetrizing $\eta$ under permutations.
+The pairing with the configuration current is unchanged by symmetrization and all scalar terms remain fixed.
+This gives the same divergence identity.
+Integrating out spectators with expanding cutoffs gives $\operatorname{div}J=0$, since each configuration current is in $L^1$.
+Cauchy--Schwarz also gives
+\[
+\int |J|^2/\rho\le \sum_i\|(p_i+A(x_i))\varphi\|_2^2. \tag{K}\label{kinetic}
+\]
+Consequently $\operatorname{div}G=0$ and $\int_{\mathbb R^3}|a|^2\rho<\infty$ by the common marginal and \eqref{kinetic} applied to both states.
+
+We prove $G\in W^{1,1}_{\rm loc}$ and, on each ball, off a single null set,
+\begin{equation}\label{eq:21}
+|G(x)-G(y)|\le |x-y|(H(x)+H(y)),\qquad H\in L^1.
+\end{equation}
+Here $\mathcal H^1$ denotes real Hardy space.
+We use Koskela and Saksman~\cite[Theorem~1]{KS}, in both directions at exponent one.
+On $\mathbb R^3$ the pointwise inequality with an integrable majorant is equivalent, for locally integrable tempered functions modulo constants, to all first derivatives belonging to $\mathcal H^1$.
+We also use boundedness of Riesz transforms on $\mathcal H^1$ and its maximal function characterization.
+
+Choose local $W^{1,3/2}$ gauges as in \S 1.
+A local gauge change acts on the Hilbert-valued slice in the first coordinate by a unit phase with gradient in $L^3$, preserving $H^1$ locally by the slice bound.
+The physical current there is the sum of
+$\operatorname{Im}\langle f,\nabla f\rangle$ and $|f|^2 A$, with $f$ the slice multiplied by $\sqrt N$.
+Cut off $f,A$ outside a larger ball.
+The curl of the first summand is a sum of antisymmetric products of first derivatives, in $\mathcal H^1$.
+For completeness, for real components $g,h$ each such minor is
+$\partial_i(g\partial_j h)-\partial_j(g\partial_i h)$.
+Convolve with a smooth normalized compact bump at scale $s$, subtract the ball mean of $g$, and bound by
+\[
+C s^{-1}(\operatorname{avg}_{B_s}|g-g_{B_s}|^3)^{1/3}
+            (\operatorname{avg}_{B_s}|\nabla h|^{3/2})^{2/3}
+ \lesssim (M|\nabla g|^{3/2})^{2/3}(M|\nabla h|^{3/2})^{2/3}
+\]
+using Sobolev--Poincaré, where $M$ is the Hardy--Littlewood maximal function.
+This has $L^1$ norm bounded by $C\|\nabla g\|_2\|\nabla h\|_2$.
+Sum over an orthonormal basis by Cauchy--Schwarz.
+The estimate also justifies passage from smooth finite columns.
+
+For the other term put $u=|f|$.
+First differences of $u,A$ are bounded by distance times endpoint sums of $g_u\in L^2,g_A\in L^{3/2}$ respectively, by the Sobolev pointwise inequality (telescope ball averages using Poincaré and the maximal function).
+Expand the difference of $u^2 A$ one factor at a time.
+After dividing by distance every product is of types $u^2 g_A$ or $u|A|g_u$, possibly at different endpoints.
+Young's inequality bounds them by endpoint sums of
+$C(u^6+|A|^3+g_A^{3/2}+g_u^2)$.
+Hence all derivatives of this compactly supported vector belong to $\mathcal H^1$ by the cited theorem.
+In particular on the larger ball $\operatorname{curl}G$ agrees with a global $\mathcal H^1$ vector $W$.
+
+Set $G_*=\operatorname{curl}(-\Delta)^{-1} W$.
+This is locally integrable and tempered by the $O(|x|^{-2})$ kernel and $W\in L^1$.
+Its derivatives are double Riesz transforms of the components of $W$ up to signs and sums.
+Thus $G_*$ has \eqref{eq:21} and locally integrable derivatives.
+Since $-\Delta G=\operatorname{curl}\operatorname{curl}G$ on the ball, $G-G_*$ is harmonic there.
+Restriction to the smaller ball proves the claim.
+Keeping the curl structure avoids an invalid strong $L^1$ estimate for arbitrary singular integrals.
+
+Return to $u=\sqrt\rho$.
+Let $g\in L^2$ be its endpoint bound.
+For $u(x)\ge u(y)>0$,
+\[
+|a(x)-a(y)|\le\frac{|G(x)-G(y)|}{u(x)^2}
+             +2|a(y)|\frac{|u(x)-u(y)|}{u(x)}.
+\]
+The larger denominator handles the mixed terms.
+By Young's inequality, on each ball $B$ off one null set
+\begin{equation}\label{eq:22}
+|a(x)-a(y)|\le |x-y|(K(x)+K(y)),\quad
+ K=C\big((H+g^2)/\rho+|a|^2\big),\qquad \int_{B} K\rho<\infty.
+\end{equation}
+No reciprocal-density integrability is needed.
+Take a countable exhaustion, Borel versions and one common exceptional set.
+
+\subsection{One flow on measurable pieces}
+
+Apply the finite-dimensional superposition principle of Ambrosio and Trevisan~\cite[Theorem~7.4]{AT} to the constant probability $\mu\,dX$ and the diagonal velocity in \eqref{eq:20} on $0\le t\le1$.
+The velocity is Borel and globally square integrable against this probability, since the marginal identity and \eqref{kinetic} give
+\[
+ \int \sum_i |a(x_i)|^2\mu(X)\,dX
+ =\int_{\mathbb R^3}|a|^2\rho\,dx
+ \le 2\sum_{j=0}^1\sum_i\|(p_i+\widetilde A_j(x_i))\varphi_j\|_2^2.
+\]
+The bound on $K$ in \eqref{eq:22} is local.
+We get absolutely continuous paths solving the ODE a.e. with the prescribed law at every time.
+Each coordinate has law $\rho\,dx/N$ at each time.
+Almost every coordinate path misses the exceptional set for a.e. time and integrates every ball's $K$ while in that ball by Fubini.
+Call such paths good.
+
+For any two good coordinate paths contained in one ball, the distance satisfies $|d'|\le (K_1+K_2)d$ a.e., where $K_i$ are their evaluations of \eqref{eq:22}.
+This gives both upper and lower Gronwall bounds.
+The union of two path images is bounded.
+Consequently good paths through the same point at any fixed time coincide.
+Disintegrate the coordinate law at time zero (one may first average over the labels).
+The conditional law is a point mass for a.e. initial point.
+This gives a measurable path map $x\mapsto(\phi_t x)_{0\le t\le1}$ on a full-measure Borel set, injective at every time.
+Because every coordinate uses the same unique good path,
+\begin{equation}\label{eq:23}
+(\phi_t)_\#(\rho\,dx)=\rho\,dx,\qquad
+       (\Phi_t)_\#(\mu\,dX)=\mu\,dX,\qquad \Phi_t=\phi_t^{\times N}.
+\end{equation}
+In particular these are simultaneous product maps.
+The measures have the same null sets as volume in their respective spaces by \S 2.
+
+Take sets of initial points whose paths stay in a fixed ball and have $\int_0^1 K(\phi_s x)\,ds$ bounded by a fixed integer.
+They give a countable cover up to null sets on which every $\phi_t$ is bi-Lipschitz with uniform bounds in time.
+We can refine them by Lusin's theorem to countably many compact pieces on each of which $x\mapsto K(\phi_\cdot x)$ is continuous into $L^1(0,1)$, since it is measurable into that separable space.
+This refinement will be used in \S 3.4.
+
+\subsection{Rigidity of the spatial derivative}
+
+Fix $t$ and a piece $D_0$ of positive measure.
+Write $\phi=\phi_t$.
+On the piece its derivative means the derivative of any Lipschitz extension at typical density points.
+It is independent of the extension, with all singular values between the two bi-Lipschitz bounds.
+Let $J_\phi=|\det D\phi|$.
+By injectivity, \eqref{eq:23} and the area formula, for a.e. $X\in D_0^N$,
+\begin{equation}\label{eq:24}
+\mu(X)=\mu(\Phi_t X)\prod_i J_\phi(x_i).
+\end{equation}
+For almost every $(z,z_3,\ldots,z_N)\in D_0^{N-1}$ the expansion \eqref{eq:18} holds both at $C_*$ and at $\Phi_t C_*$.
+Indeed the map on the independent center parameters is bi-Lipschitz there.
+We may also take density points, differentiability points and Lebesgue points of the restricted Jacobians.
+For $N=2$ only $z$ is chosen.
+
+Let $L=D\phi(z)$, $\mathcal D=\operatorname{diag}(L,L,D\phi(z_3),\ldots)$, $J_*=|\det\mathcal D|$.
+In a fixed small product box of displacements use the mask
+$M_s(H)=\prod_i\mathbf{1}_{D_0}(C_{*,i}+s h_i)$, the product Jacobian $J_s$ at those points and the scaled map $B_s(H)=(\Phi_t(C_*+sH)-\Phi_t C_*)/s$.
+Extend the component maps Lipschitzly when needed.
+Then $M_s\to1$ in $L^1$, $M_s J_s\to J_*$ in $L^1$ with uniform bounds and $B_s\to\mathcal D H$ uniformly there.
+The errors in \eqref{eq:18} pull back on the mask with the same order by change of variables.
+Comparing the nonzero leading integrals in \eqref{eq:24} gives $k=k'$ for the two expansions and then $p=J_*p'(\mathcal D H)$.
+
+After normalization, moving the cusp terms to the right gives in $L^1$
+\begin{equation}\label{eq:25}
+M_s\left(\frac{J_s p'(B_s)-p}{s}+J_s q'_s(B_s)-q_s\right)
+       \longrightarrow |d|R-J_*|Ld|R'(\mathcal D H).
+\end{equation}
+In particular the mask is \textbf{inside} the expression divided by $s$.
+Density one would not give an $o(s)$ estimate for its complement.
+The left side is a sum of a bounded number of products of functions of $x$ and functions of $Y$.
+The degree bound, separate substitutions, Jacobians and masks give this rank bound independently of all coefficients.
+Rank at most $m_0$ makes every order $m_0+1$ determinant of integrals against separate bounded tests vanish.
+This passes to the limit.
+For a continuous limit, approximate point masses in the interior in both variables.
+Its $x$-sections must span dimension at most $m_0$, since independent continuous functions admit a nonsingular evaluation matrix.
+
+If the right side of \eqref{eq:25} is nonzero, one can choose arbitrarily many nonzero sections with distinct $y$ in the interior of the $x$ ball by continuity (use equal balls for $x,y$).
+Each is analytic except at its own $y$.
+It cannot be smooth there.
+Its first nonzero homogeneous term in $d$ has degree $l+1$ and parity $(-1)^l$ for some $l$, inconsistent with the Taylor parity of degree $l+1$.
+Each singularity therefore forces the coefficient of that section to vanish in any linear relation.
+This contradicts bounded rank.
+Hence \eqref{eq:25} has zero limit.
+Comparing the least normal terms using \eqref{eq:19} and $p=J_*p'(\mathcal D H)$ gives
+\[
+(|d|-|Ld|)\,p_{[2j]}=0 .
+\]
+Here $\mathcal D$ preserves the splitting into normal and tangential variables, so the least degrees agree.
+Thus $L$ is orthogonal.
+Fubini and the countable cover show $D_{\rm ap}\phi_t\in O(3)$ a.e. for every fixed $t$.
+
+\subsection{From the differential to a single global rotation}
+
+It is important to exclude piecewise rotations across a bad set.
+First we show that the approximate differential of $a$ is skew a.e.
+On each ball the restrictions of $a$ to $\{K\le j\}$ outside the exceptional set are Lipschitz by \eqref{eq:22}.
+At a.e. point the chosen Lipschitz extensions on levels containing the point are differentiable with the same derivative, denoted by $D_{\rm ap}a$.
+Its norm is bounded by $2\lceil K+1\rceil$ there by choosing a suitable level.
+
+On a compact piece from \S 3.2 take a density point $x$ where all rational-time derivatives are orthogonal, and for a.e. $s$ the point $\phi_s x$ is good for all the preceding velocity derivatives.
+This holds a.e. by \eqref{eq:23}.
+For a unit direction $e$ choose $y_i$ in the piece tending to $x$ in that direction.
+The difference quotients
+\[
+V_i(t)=\frac{\phi_t y_i-\phi_t x}{|y_i-x|}
+\]
+are uniformly bounded and have derivatives dominated in norm by a constant times $K(\phi_t y_i)+K(\phi_t x)$.
+These bounds converge in $L^1$ by the refinement, hence are uniformly integrable.
+Pass to a uniformly convergent subsequence and to a.e. convergence of the $K$ values.
+At a.e. $s$ the two images then eventually lie in one common finite level.
+Differentiability of the corresponding Lipschitz extension at $\phi_s x$ gives convergence of the velocity quotients to $D_{\rm ap}a(\phi_s x)V(s)$.
+Uniform integrability permits integration.
+Thus
+\[
+V'=D_{\rm ap}a(\phi_s x)V,\qquad V(0)=e.
+\]
+Use the three basis directions.
+The resulting matrix with columns $V$ equals the rational-time derivatives at every rational time by their very definition.
+It is continuous, hence orthogonal at all times.
+Differentiating its Gram matrix gives $\operatorname{sym} D_{\rm ap}a(\phi_s x)=0$ for a.e. $s$.
+By \eqref{eq:23} and Fubini the same holds a.e. in space.
+
+For each fixed direction almost every parallel line has locally absolutely continuous restrictions of $G$ and $u$, and $u$ is strictly positive \textbf{everywhere on that line}.
+To justify the latter, a polar set projects to a planar null set by the one-dimensional $H^1$ supremum bound on the lines integrated over their transverse plane.
+The quasi-continuous representative agrees there with the continuous line representative on almost every line, by smooth approximation with a subsequence converging quasi-everywhere and in line $H^1$ on bounded cylinders for almost every line.
+Thus $a=G/u^2$ is locally absolutely continuous on those lines with derivative the quotient rule a.e., agreeing with the approximate differential by Sobolev approximate differentiability.
+Its component along the line is constant.
+By polar coordinates and Fubini this gives
+\[
+(a(x)-a(y))\cdot(x-y)=0\quad\text{for a.e. }(x,y).
+\]
+Choose four affinely independent typical anchors $y$.
+Subtract the equation for the first anchor from the other three.
+This expresses $a(x)$ a.e. as an affine map, whose linear part is skew by the same identity.
+The affine flow now agrees with the good paths by the ODE and \eqref{eq:23}, since the exceptional spatial set is visited only for a null set of times.
+It preserves $\rho\,dx$.
+This finite absolutely continuous measure has a unique spatial median, the minimizer of $\int(|x-o|-|x|)\rho(x)\,dx$.
+The objective is finite and strictly convex, and coercivity follows by enclosing more than half the mass in a fixed ball.
+Each preserving isometry fixes the median, since it changes the objective only by a constant under the corresponding change of argument.
+The generator therefore has the claimed form.
+This proves the transport lemma.\hfill$\square$
+
+\section{Aligning the records}
+
+Take a reference ensemble $\{\lambda_\alpha,\psi_\alpha\}$ and a competing ensemble $\{\lambda'_\beta,\psi'_\beta\}$ satisfying \eqref{eq:1}.
+In the reference gauge set
+\[
+a=A_1-A_0+\nabla\chi=(J_1-J_0)/\rho .
+\]
+The current estimate gives $\int|a|^2\rho<\infty$.
+Map every reference occupation to system 1 by multiplication by $\exp(i\sum_i\chi(x_i))$ and every competing occupation to system 0 by the inverse.
+These are valid trials even at the initial regularity of $\chi$.
+Locally in the first coordinate $\int_K|\nabla\chi|^2\rho<\infty$ by \eqref{eq:1} and the kinetic and potential estimates.
+Each positive-weight component satisfies the same finiteness, and similarly in every coordinate.
+The product rule holds by absolute continuity on lines, with the extra derivative square integrable locally.
+Globally the new covariant derivative equals the old one plus $a$ on the forward trial and minus $a$ on the reverse trial, up to the phase.
+The scalar expectations transfer by equality of densities.
+The two changes in \textbf{mean} energy are therefore
+\[
+\int(v_1-v_0)\rho+\int a\cdot J_0+\tfrac12\int |a|^2\rho,\qquad
+ \int(v_0-v_1)\rho-\int a\cdot J_1+\tfrac12\int |a|^2\rho.
+\]
+Their sum is zero.
+Both inequalities are equalities, so every transferred occupation minimizes.
+In particular for any one $\psi_\alpha$ the difference of its two configuration currents, before and after transfer, is $(\mu_\alpha a(x_i))_i$.
+The one-body difference is $\rho_\alpha a$.
+Thus \eqref{eq:20} holds with the individual probability and the lemma applies.
+It gives a single affine rotation $a$ a.e.
+The ensemble density is preserved, so its own median $o$ is fixed and $a=a_b$ about this $o$.
+In particular
+\begin{equation}\label{eq:26}
+\nabla\chi=A_0+a_b-A_1\in L^3_{\rm loc},\qquad B_1-B_0=2b.
+\end{equation}
+After the aligning gauge, the \emph{same} $\psi_\alpha$ minimizes for $(v_1,A_0+a_b)$.
+All this works for one positive-weight occupation even when the other ensemble is unrelated to the reference.
+
+For any such common vector, subtract the equations with $f=v_1+|A_0+a_b|^2/2-U_0$ and $c=E_1-E_0$ to obtain
+\begin{equation}\label{eq:27}
+(L_b+\sum_i f(x_i)-c)\psi_\alpha=0.
+\end{equation}
+The scalar products with compact tests exist even for local $L^1$ competitors by Cauchy--Schwarz against $|v_1|$ and finite absolute expectation.
+Polarizing the minimum against compact tests and antisymmetrizing them gives the full equation.
+Since $a_b$ is smooth with zero divergence, \eqref{eq:27} holds as an a.e. equality of locally integrable functions.
+If $b=0$, nonvanishing a.e. and Fubini give $f=c/N$.
+Likewise any two answers for a fixed $b$ differ by a scalar constant, by subtracting their equations on this same vector.
+This proves the asserted one-to-one correspondence.
+
+We will also use \eqref{eq:27} for common eigenvectors that are obtained by rotating the reference.
+For $R_t$ the rotation flow of $a_b$,
+\begin{equation}\label{eq:28}
+\psi_\alpha(R_t X)=e^{ict}
+       \prod_i\exp\!\left(-i\int_0^t f(R_s x_i)\,ds\right)\psi_\alpha(X).
+\end{equation}
+Here $R_t X$ rotates all particles about $o$.
+To justify this at fixed time, work on invariant bounded products.
+By Fubini the coefficient is integrable on compact time intervals for almost all initial points.
+Pullback of a locally $H^1$ function by the smooth flow is absolutely continuous in time on almost all trajectories, with derivative the vector field acting on the function, by smooth approximation and Fubini.
+Integrate the scalar ODE in \eqref{eq:27}.
+The identity then holds in $L^2$ for every fixed time by strong continuity on the left and dominated convergence on the right.
+The phase and scalar in \eqref{eq:28} are common to all occupations.
+
+\section{Rotating the reference}
+
+Define $\mathcal G$ to consist of rotations $R$ about $o$ for which there are a measurable unit phase $z_R$ and constant $|\zeta_R|=1$ such that, simultaneously for all reference occupations,
+\begin{equation}\label{eq:29}
+\psi_\alpha(RX)=\zeta_R\prod_i z_R(x_i)\psi_\alpha(X).
+\end{equation}
+It is a subgroup by composition and inversion.
+No topological closure is assumed.
+It is unchanged by rephasing the ensemble by a common one-particle gauge.
+If there is any nonuniqueness, \eqref{eq:28} gives a full circle subgroup.
+
+For notation, if the linear part of $R$ is $S$, write $A^R(x)=S^T A(Rx)$, $v^R(x)=v(Rx)$.
+The rotated vector $\psi_\alpha(RX)$ is an eigenvector of $(v_0^R,A_0^R)$ at the same energy, since the pair interaction is Coulomb.
+For each fixed $R\in\mathcal G$ we now prove
+\begin{equation}\label{eq:30}
+A_0^R+g_R=A_0+a_{c_R},\qquad
+       g_R=\operatorname{Im}(\overline{z_R}\nabla z_R),\qquad
+       B_0^R-B_0=2c_R
+\end{equation}
+for some constant $c_R$, including regularity of the phase.
+This identity constrains the rotated vector potential using only the transformation law of the occupied states.
+
+First fix one occupation and put $F(x)=\psi_\alpha(x,\cdot)$ in its spectator Hilbert space.
+Divide the corresponding rotated slice by the constant and spectator factors on the right of \eqref{eq:29}, a fixed unitary multiplication on that Hilbert space, to obtain $F'(x)=z_R(x)F(x)$.
+Both are locally $H^1$.
+On almost every coordinate line their continuous representatives satisfy the equality of norms, with $\|F\|$ strictly positive on the whole line by \S 2 and the projection argument in \S 3.4.
+Thus $z_R=\langle F,F'\rangle/\|F\|^2$ has a locally absolutely continuous representative there.
+Its logarithmic derivatives $g_R$ are measurable and real.
+They need not yet be integrable unweighted.
+The product rule along these lines in the Hilbert space gives the local derivative identity, hence the full configuration currents differ by
+\[
+\mu_\alpha(X)\big(A_0^R(x_i)-A_0(x_i)+g_R(x_i)\big)_i .
+\]
+In particular the one-body difference is $\rho_\alpha$ times that same velocity.
+Both currents have zero total divergence.
+Apply \S 3 to this pair.
+The resulting velocity preserves every occupation's marginal by the same current identity (or by applying \S 3 separately), hence preserves the ensemble marginal and fixes $o$.
+This proves the first identity of \eqref{eq:30}.
+Now $g_R$ is locally bounded in the gauge \eqref{eq:2}, so $\nabla z_R=i z_R g_R$ on lines gives $z_R\in W^{1,\infty}_{\rm loc}$.
+A local continuous argument of this unit phase shows $\operatorname{curl}g_R=0$ in distributions.
+This proves the last identity.
+The straightening argument excludes hidden circulation defects on the polar set.
+
+Gauge transforming the rotated equation by the inverse of the product phase gives the original ensemble as common eigenvectors for $(v_0^R,A_0+a_{c_R})$.
+Their energies remain unchanged.
+Consequently if $c_R\ne0$, \eqref{eq:27}--\eqref{eq:28} put the entire circle about $c_R$ in $\mathcal G$.
+These assertions are independent of the choice of gauge.
+Indeed changing $A_0$ by $\nabla h$ changes $g_R$ by $\nabla h-(\nabla h)^R$.
+For the bounded gauges below the preceding line argument continues to apply.
+
+There are just two cases once $\mathcal G$ contains a circle.
+Two nonparallel axes of circle subgroups generate all of $SO(3)$.
+For example conjugate one axis by a rotation about the other to get three independent directions.
+Products of the three one-parameter groups contain a neighborhood of the identity by the inverse function theorem, and $SO(3)$ is connected.
+
+\textbf{One circle axis.} Denote it by $n$.
+For every $R$ in that circle, $c_R$ is parallel to $n$ or zero.
+Since $B_0^R-B_0=2c_R$ is constant, integrating over the unit ball centered at $o$ gives $2c_R=(S^T-I)\operatorname{avg}_{B(o,1)} B_0$, perpendicular to $n$.
+Thus $c_R=0$.
+Average $A_0^R$ over this circle to get an equivariant $C$ with the same curl as $A_0$.
+Their difference is a locally bounded gradient.
+In the gauge $A_0=C$, \eqref{eq:30} gives $g_R=0$, so \eqref{eq:29} acts by a scalar common to all occupations.
+This scalar is a continuous character by continuity of rotations on $L^2$, hence $e^{imt}$ for an integer $m$ with unit-speed rotation angle $t$.
+Thus $L_n\psi_\alpha=m\psi_\alpha$ in this gauge.
+
+The rotated reference equations now have the same $C$ and energy, so subtraction and a.e. nonvanishing yield $v_0^R=v_0$ a.e. for each $R$ in the circle.
+Invariance here and below is in the space of local functions, so no intersection over uncountably many null sets is needed.
+Every competitor has $b=tn$ by \eqref{eq:28}.
+In \eqref{eq:27} the angular term is the constant $tm$ on every occupation.
+Thus $f$ is constant a.e. and can be set to zero.
+This gives \eqref{eq:4}.
+
+\textbf{All rotations.} Average the last identity of \eqref{eq:30} over $SO(3)$.
+The constants $c_R$ are continuous in $R$ by the ball formula above.
+The average of $B_0^R$ is an equivariant divergence-free field, radial as a vector, of the form $\beta(|r|)r/|r|$.
+Testing by radial functions away from zero forces $|r|^2\beta(|r|)$ to be constant.
+A nonzero constant is excluded by local $L^{3/2}$ at the center (also by distributional divergence there).
+Hence $B_0=2d_0$ is constant.
+Choose $A_0=a_{d_0}$.
+Then $c_R=S^T d_0-d_0$ and again $g_R=0$.
+The common continuous character is trivial because each rotation is conjugate to its inverse, and $SO(3)$ is connected.
+Every occupation is rotation invariant.
+These are orbital rotations only.
+
+Now all $L_b$ vanish on each occupation.
+Subtract the rotated and original equations, using $A_0^R-A_0=a_{c_R}$.
+This yields $U_0^R=U_0$ by Fubini and a.e. nonvanishing.
+Thus $U=U_0$ is radial.
+Equation \eqref{eq:27} for any other answer again forces a constant $f$.
+This proves the necessary form in \eqref{eq:6}.
+In particular a reference with a transverse uniform component added to an axial background cannot produce a second independent axis of ambiguity while retaining a nonuniform field.
+
+The distinction between invariance and covariance matters here.
+In the gauge $A_d=a_d$ the occupations and the compensated scalar $U$ are invariant under all orbital rotations.
+The vector family transforms covariantly, since $A_d^R=A_{S^T d}$ and $v_d^R=v_{S^T d}$.
+A fixed Hamiltonian with $d\ne0$ need not commute with every orbital rotation.
+In the axial case $U$ is invariant under the circle, $A_t$ is equivariant, and the occupations transform by the same character.
+
+\section{Which parameters actually occur?}
+
+Work in a nonsingleton case, so a second answer with $b\ne0$ already exists.
+We prove necessity and sufficiency without any unproved compactness of a sequence of minimizing sectors.
+
+\textbf{Domains.} Equation \eqref{eq:26} gives $\int |a_b|^2\rho<\infty$.
+In the axial case it gives $\int |a_n|^2\rho<\infty$.
+From \eqref{eq:4} for that one second answer and integrability of both scalar expectations we also have $\int |C\cdot a_n|\rho<\infty$.
+In the spherical case $\rho$ is radial and the same bound gives $\int |r|^2\rho<\infty$ by spherical averaging.
+Consequently the fixed occupations and their ensemble are admissible at every finite parameter of the corresponding family.
+This also covers gauges with poor growth of the reference at infinity.
+All candidates are locally bounded in the vector entry and locally Rollnik in the scalar entry.
+For these candidates compact smooth fermionic functions approximate every admissible vector in norm and energy, including the absolute scalar and pair integrals.
+First multiply by expanding smooth rotation-invariant configuration cutoffs using magnetic differentiation and absolute integrability.
+On a fixed enlarged compact use $H^1$ approximation, the local bounds and the sliced form estimate of \S 2, and antisymmetrize.
+Cutoffs can be taken to commute with the angular actions.
+
+\textbf{Axial case.} On compact tests the family of forms is exactly $q_0+tL_n$ in quadratic form notation.
+The reference form is invariant under axial rotations.
+Projecting by the circle characters preserves compact smooth tests, and Fourier partial sums of such a test converge in $H^1$ on one fixed compact by smoothness of the circle orbit, also in the forms.
+Distinct modes are orthogonal for each invariant form by polarization and averaging.
+Every integer mode has a nonzero compact smooth fermionic test.
+For example antisymmetrize orbitals in disjoint cylindrical annuli away from the axis, one with angular factor $e^{ik\theta}$ and the others with zero angular number.
+Each $E_k$ is finite, bounded below by $E$.
+Approximate a reference occupation as above and project back onto its mode $m$ to get $E_m=E$.
+Its energy at parameter $t$ is $E+tm$, by the identity on invariant cutoffs in the mode followed by the convergence just proved.
+
+Thus the reference ensemble minimizes exactly when $E_k+tk\ge E+tm$ for \textbf{every} integer $k$.
+Necessity for any answer follows from the crossed comparison in \S 4 and the necessary potential formula.
+Sufficiency follows by summing the inequalities for finite Fourier sums, then taking the two density limits.
+This is \eqref{eq:5}.
+In particular the two neighboring test modes bound both ends finitely.
+The endpoints satisfy every non-strict inequality, and the original ensemble attains them.
+There is no assumption that a competing mode attains its infimum.
+For using \eqref{eq:4}--\eqref{eq:5} directly as a sufficient test before any second answer is known, require the given reference occupations to be in mode $m$ and admissible at the tested parameter, including finite ensemble means.
+
+\textbf{Spherical case.} Write the forms as $q_{\rm rad}+L_d$.
+Average $q_{\rm rad}+L_{d_0}$ over rotations on compact tests to get $q_{\rm rad}\ge E$ on normalized tests.
+The invariant occupations have energy $E$ in every member by invariant cutoffs.
+This gives $F_0=E$.
+Rotate the quantization axis to the direction of $d$, so the form in mode $k$ is $q_{\rm rad}+|d| k$.
+The infima $F_k$ do not depend on the axis, and $F_{-k}=F_k$ by a rotation reversing it.
+The preceding argument gives precisely \eqref{eq:6}.
+Its radius is finite by a test in mode one, and positive since at least two distinct parameters are known.
+All reference occupations remain minimizers on its closed boundary.
+Conversely the same test suffices for invariant occupations of finite second moment with a radial scalar $U$ and reference bottom $E$ in the normalization above.
+
+If no second answer exists, \eqref{eq:26}--\eqref{eq:27} give the singleton conclusion.
+This completes the classification including degeneracies.
+It does not require the occupied space to equal the entire ground eigenspace at a crossing.
+
+\section{Sharpness and an injective augmentation}
+
+\subsection{A ball at every particle number}
+
+We first work at a positive pair coefficient $\lambda$ chosen below. The dilation in \S 7.2 identifies this problem with unit coupling, so the classification applies. Equivalently, in \eqref{eq:15} and \eqref{eq:19} the right sides acquire the same factor $\lambda$, which cancels in the rigidity argument.
+
+We construct traps in which there are as many negative one-particle $s$ orbitals as needed while every nonzero angular channel has positive energy growing at least linearly in its angular number.
+This avoids assuming closed atomic shells.
+In scaled units use
+\[
+V_\delta(x)=\tfrac12 |x|^2-\frac1{2(|x|^2+\delta^2)} .
+\]
+The one-body Schrödinger operator at zero vector potential has compact resolvent.
+For a radial state write its reduced radial function as $u(r)$, so the kinetic form is $\tfrac12\int |u'|^2dr$.
+For $r\ge\delta$ one has $-1/(2(r^2+\delta^2))\le-1/(4r^2)$.
+For $u=r^{1/2}f(\log r)$ supported in $[\delta,1/2]$ the radial form is at most
+\[
+\int\left(\tfrac12 |f'|^2-\tfrac18 |f|^2+
+                              \tfrac12 e^{4s}|f|^2\right)ds,\quad s=\log r.
+\]
+The cross term integrates to zero.
+On each interval of length $10$ take a Dirichlet sine extended by zero.
+The quotient by $\int |f|^2ds$ is bounded above by $\pi^2/200-1/8+1/32<-11/800$ using $\pi<4$.
+The squared radial norm is $\int e^{2s}|f|^2 ds\le\frac14\int |f|^2ds$.
+With $\delta=e^{-10N}/2$ there are $N$ disjoint interiors.
+The same bounds hold on their span, so the radial min--max principle gives at least $N$ radial eigenvalues strictly below $-1/20$.
+
+For orbital angular momentum $l\ge1$ the potential with centrifugal term is bounded below by
+\[
+\frac{l(l+1)-1}{2r^2}+\frac{r^2}{2}
+                         \ \ge\ \sqrt{l(l+1)-1}\ \ge l.
+\]
+Thus the free fermionic bottom $E_{\rm f}$ fills only $s$ orbitals with energy below $-1/20$, for any spin multiplicity.
+Compare any determinant in an angular eigenbasis with a fixed lowest determinant.
+Each added nonzero-$l$ orbital costs at least $l+1/20$ over any missing occupied orbital, and all other replacements cost nonnegatively.
+A determinant of total axial number $k\ne0$ therefore costs at least $E_{\rm f}+|k|+1/20$.
+Moreover the space orthogonal to the all-$s$ determinant span costs at least $E_{\rm f}+1+1/20$.
+Both bounds extend by eigenbasis expansion.
+In particular the latter bound applies on the orthogonal complement of the rotation-invariant subspace, since all-$s$ determinants are invariant.
+
+Use the explicit pair coefficient
+\[
+\lambda=\frac{\delta}{40 N(N-1)} .
+\]
+For a normalized lowest determinant the sum of gradient squares is at most $N/\delta^2$, since $E_{\rm f}<0$ and the potential is bounded below by $-1/(2\delta^2)$ per electron.
+Every individual gradient norm is at most $1/\delta$ by exchange.
+Hardy's inequality in one coordinate centered at the other and Cauchy--Schwarz bound each pair expectation by $2/\delta$.
+Thus the perturbation costs at most $1/40$ on the trial.
+The interacting bottom $E$ is attained by confinement and is at most $E_{\rm f}+1/40$.
+The form controls the oscillator form up to a constant, and the positive pair form is continuous on $H^1$.
+By rotational invariance the invariant subspace and its orthogonal complement reduce the form, and the complementary lower bound forces every ground state to be invariant.
+Moments are finite.
+For all $k\ge1$,
+\[
+F_k-E\ge k+1/40 .
+\]
+The sufficient test of \S 6 therefore gives $|d|\le1$ and \S\S 4--6 force the entire set to be a ball.
+All occupations can be chosen real at the central field by conjugation symmetry.
+
+\subsection{A segment with nonconstant magnetic field}
+
+Use the same trap, $\lambda$ and an axis $n$ through zero.
+Let $h$ be a smooth radial cutoff supported in $|x|\le1/2$, equal to one near zero and taking values in $[0,1]$.
+Put $C=\epsilon h a_n$, $U=V_\delta$, with $\epsilon=1/4$.
+The new orbital term upon expanding the magnetic square is $\epsilon\sum_i h(x_i)L_{n,i}$, since the divergence is zero.
+The individual orbital component $L_{n,i}$ is taken about the origin.
+In the one-body problem the angular channels $(l,m)$ still separate.
+The $s$ channel is unchanged.
+In all $l\ge1$ channels the original bound $l$ holds outside the cutoff.
+On its support the potential including centrifugal and magnetic terms satisfies
+\[
+\frac{l(l+1)-1}{2r^2}+\frac{r^2}{2}+\epsilon h m
+                     \ge 2l^2-l/4\ge l .
+\]
+The confining operator still has compact resolvent.
+In its separated eigenbasis the same determinant comparison therefore gives the identical free bottom $E_{\rm f}$, the identical all-$s$ trial and the lower bound $E_{\rm f}+|k|+1/20$ in every nonzero total axial sector, even after adding the positive pair repulsion.
+Hence every interacting ground occupation has axial number zero and $E_k-E\ge |k|+1/40$ for $k\ne0$.
+
+Formula \eqref{eq:5} includes $|t|\le1$ with $A_t=C+t a_n$.
+The spatial median is on the symmetry axis by uniqueness, so $a_n$ is unchanged by using the median.
+The curl of $C$ is $2\epsilon n$ near zero and zero outside the cutoff.
+A ball would force a uniform reference field, hence the exact set is a segment.
+
+\textbf{Exact endpoints in both examples.} Consider a coefficient vector $b$ of length greater than one, $b=d$ in the radial example and $b=tn$ in the axial example.
+Take a fixed compact smooth normalized fermionic state.
+Translate every particle by $y=R e$ for a unit $e\perp b$ and multiply by $\exp(-i\sum_i (b\times y)\cdot x_i)$.
+For large $R$ the translated state misses the cutoff.
+In both examples $b\times o=0$, since the median is at the origin in the radial case and lies on the axis in the axial case.
+Writing $x_i=z_i+y$, the phase subtracts the constant $b\times y$ from the momentum.
+The remaining covariant derivative $p_i+b\times z_i$ is independent of $R$.
+The repulsion is unchanged.
+The scalar expectation is
+\[
+\tfrac N2(1-|b|^2)R^2+O(R+1),
+\]
+so the energy has infimum $-\infty$.
+The ball and segment in coefficient space are therefore \textbf{exactly} $|d|\le1$ and $-1\le t\le1$.
+
+At a boundary point of the ball choose the quantization axis parallel to $d$.
+For the segment use the given axis $n$ at both endpoints.
+In scaled energy units the infimum in each axial mode $k\ne0$ exceeds the bottom by at least $1/40$.
+Indeed the perturbation decreases that mode's energy by at most $|k|$, against the lower bound $|k|+1/40$ for its initial excess.
+This estimate gives no gap above the entire ground space since it leaves the excited spectrum in mode zero uncontrolled.
+Since the excess of each nonzero mode is strictly positive at the boundary, the endpoint infima in \eqref{eq:5} and \eqref{eq:6} can be approached only along unbounded angular numbers.
+
+\textbf{Return to unit coupling.} In both examples let physical coordinates be $X=\lambda X'$.
+Take physical $A(x)=\lambda^{-1} A_{\rm scaled}(x/\lambda)$ and $v(x)=\lambda^{-2}v_{\rm scaled}(x/\lambda)$.
+Unitary dilation and multiplication by $\lambda^2$ give the scaled Hamiltonian with pair coefficient $\lambda$ from physical coefficient one.
+Densities and paramagnetic currents scale by $\lambda^{-3}$ and $\lambda^{-4}$, and magnetic fields by $\lambda^{-2}$.
+All inequalities and equalities of records transfer.
+The physical field radius and the physical half-length of the segment are both $2/\lambda^2$.
+
+\textbf{Singleton.} For a concrete example take three balls of unequal radii with pairwise disjoint closures and noncollinear centers, and in each add a vector potential of the form $(n\times(x-c))\exp[-1/(R^2-|x-c|^2)]$ on $|x-c|<R$, zero outside.
+Each curl is nonzero at its center and analytic inside, so the support of the sum of curls is the union of the three closed balls.
+No continuous axial symmetry can preserve that support, since it would fix all three centers.
+A confining oscillator scalar gives a minimum.
+Neither \eqref{eq:4} nor \eqref{eq:6} is possible.
+
+\subsection{How much extra data restore uniqueness?}
+
+If two vector representatives belong to $L^3+L^\infty$ globally, \eqref{eq:26} implies equality of their curls.
+In fact test the constant curl difference against $\eta(x/R)$ for a compact bump with nonzero integral.
+The constant term scales as $R^3$, while integration by parts against the two summands gives $O(R)+O(R^2)$.
+Gauge and scalar uniqueness follow.
+Global decay or boundedness is not required in the classification itself.
+
+For the unrestricted growth in \eqref{eq:2}--\eqref{eq:3}, fix any nonzero nonnegative smooth compact bump $w$.
+The following \textbf{three real numbers} suffice in addition to the gauge orbit \eqref{eq:1}:
+\[
+M_w=\int w(x)\,r\times J(x)\,dx .
+\]
+Indeed by \eqref{eq:26}
+\begin{equation}\label{eq:31}
+M_{w,1}-M_{w,0}=
+        \left[\int w\rho\,(|r|^2 I-rr^T)\,dx\right] b .
+\end{equation}
+The matrix is positive definite because $\rho>0$ a.e. and no line contains the positive set of $w$.
+Thus \eqref{eq:31} determines $b$ and then the scalar modulo constants.
+In the ball examples the physical current is an affine function of the three field parameters throughout a set with interior.
+Indeed, with the same ensemble throughout, $J_d=J_0+\rho(d\times r)$.
+Any two real linear probes restrict to an affine map whose linear part has a nonzero kernel.
+A small displacement in that kernel stays in the ball from any interior point.
+Fewer than three fixed real linear measurements of $J$ cannot be injective there, even if chosen from the common paramagnetic record.
+This gives sharpness for that class of additional measurements.
+
+\section{Scope, a singular boundary and prior work}
+
+\subsection{What a completely unrestricted curl would allow}
+
+The following separate example explains why regularity of the reference matters.
+It uses a \textbf{distributional} magnetic field outside \eqref{eq:2}--\eqref{eq:3}.
+For every $N$ let
+\[
+A_*(x)=e_2\,\eta(x_1)|x_1|^{-1/2},\qquad
+    v_M(x)=|x|^2+M\,\theta(x_1)
+\]
+with $\eta$ a smooth compact cutoff equal to one near zero and $\theta(t)=0$ for $t\le0$, $\theta(t)=e^{-1/t}$ for $t>0$.
+Use the finite integral energy on $H^1$ with finite oscillator moment and $A_*\psi\in L^2$ in each coordinate.
+This is a densely defined closed form.
+Indeed on almost every transverse slice a one-dimensional $H^1$ function with $\int_{-c}^c |f|^2/|t|<\infty$ has trace zero.
+Conversely on either half-line zero trace gives $\int |f|^2/t^2\le4\int |f'|^2$.
+Thus the indicated domain is exactly the oscillator form domain with zero traces on all the particle planes.
+The magnetic norm plus mass controls the normal derivatives since $A_{*,1}=0$, hence also $\|A_*\psi\|$ by Hardy, and then the remaining ordinary derivatives by the triangle inequality.
+The converse bound is immediate.
+Coulomb terms are form bounded there by ordinary Hardy.
+This proves closedness and compact embedding by confinement.
+Smooth tests away from the planes are dense in this domain by the half-space zero trace theorem, cutoff and approximation on each orthant.
+No separate boundary condition was imposed on the integral energy.
+
+The form splits across choices of half-spaces for all particles, since every trace is zero.
+Grouping these choices by the number of particles on the right respects exchange.
+A fixed normalized smooth determinant supported entirely to the left costs some $E_*<\infty$, independently of $M$.
+Fix $L>E_*$ and $h>0$ with $Lh^2\le1$.
+Choose $M$ with $M\theta(h)\ge L$.
+On a right half-line
+\[
+L\int_0^h|f|^2\le (Lh^2/2)\int_0^h|f'|^2,\qquad
+   L\int_h^\infty |f|^2\le M\int_h^\infty\theta |f|^2.
+\]
+Every piece with at least one electron on the right costs at least $L$ times its squared norm.
+This bound survives arbitrary smooth compact vector perturbations on the right by the one-dimensional diamagnetic inequality on $|f|$, and arbitrary nonnegative smooth compact scalar additions there.
+They preserve the form domain.
+All minimizers are supported entirely to the left and remain minimizers under all these changes.
+Both currents and the density stay fixed while the curls can differ in infinitely many independent directions.
+Even positive-volume continuation fails.
+Here $A_*\in L^p_{\rm loc}$ for $p<2$ but $A_*\notin L^2_{\rm loc}$.
+This is no claim of a threshold at $p=2$.
+In particular the example does not settle the gap between arbitrary critical fields and \eqref{eq:2}.
+
+For ordinary fields \eqref{eq:2} the proof of \S 2.1 also gives finite order at \textbf{every} center when $v_0,\operatorname{div} A_0\in L^p_{\rm loc}$ for some $p>3/2$, since Hölder gives the power $2-3/p$ in their form constants.
+For general local Rollnik data the statement proved here is the positive-volume and quasi-everywhere result of \S 1.
+We have not proved pointwise strong continuation at every exceptional center or automatic positivity for every possible reference satisfying only \eqref{eq:3}.
+
+\subsection{Distinctions from earlier results}
+
+Capelle and Vignale~\cite{CV} exhibit magnetic nonuniqueness through angular momentum.
+Tellgren et al.~\cite[Eq.~(78) and Theorem~6]{Tell} study uniform fields and integrated data.
+Their uniqueness theorem assumes nondegeneracy and absence of cylindrical symmetry.
+Laestadius and Tellgren~\cite{LT} treat shared ground states in the presence of degeneracy.
+
+Wu and Peng~\cite[Theorems A, C, D and \S\S 4--7]{WP} prove the two positivity properties for locally Lipschitz vector potentials and the rotation law in a common gauge.
+Their \S 7.2 already proves closed convexity of the set of admissible rotation parameters, using an additive test on a chosen vector and a ground inequality against compact tests.
+Their \S\S 7.3--7.4 give axial examples and a two-electron ball.
+Their distributional comparison in \S 11.3 is discussed in \S 9 below.
+Here the measurable product flow in \eqref{eq:21}--\eqref{eq:25} permits a rough aligning phase.
+Applying rigidity again in \eqref{eq:30} constrains the rotated reference itself.
+This gives the three possible shapes and the exact compensation law.
+The examples in \S 7 realize both nonsingleton shapes at every finite particle number $N\ge2$.
+
+Laestadius~\cite[Theorem~1.1]{Lae} disproves the total-current conjecture for two spinless electrons with bounded potentials.
+Pullagurla~\cite{Pul} reports all spinless $N\ge2$ and even spin-half $N\ge4$ without Zeeman coupling.
+With $J_1=J_0$ one has $j_{p,1}-j_{p,0}=\rho(A_0-A_1)$, which generally fails \eqref{eq:1}.
+Hence equality of physical records alone does not justify the crossed comparison in \S 4.
+
+For a broader comparison of the formulations see Penz et al.~\cite{Penz}.
+The classification here concerns \eqref{eq:1}.
+It leaves open the analogous classification for total currents and does not cover Pauli models with an unrecorded spin magnetization.
+
+\section{Extension to distributional scalar competitors}
+
+Wu and Peng, \hyperref[predecessor]{\S 11.3}, already obtained the rotation law and scalar uniqueness at fixed rotation for form-bounded distributional competitors in their common-gauge setting.
+Their test reconstructs a candidate functional on transition densities.
+Here we recover a coefficient integrable along almost every rotation orbit, use the rotated reference to force the compensated scalar, and realize the full parameter range for the specified split forms.
+
+A general form distribution cannot be restricted directly to a circle.
+We first recover a measurable scalar from contractions of a common occupation and then use capacity to justify integration along almost every orbit.
+
+\textbf{Additional class.} Keep the reference and the magnetic class as before.
+In addition to \eqref{eq:3}, allow scalar competitors given by $v_1=V+D$, where $V$ is real locally Rollnik and $D$ a real distribution satisfying
+\begin{equation}\label{eq:32}
+|\langle D,|h|^2\rangle|\le C\|h\|_{H^1}^2
+                          \quad(h\in C_c^\infty(\mathbb R^3)).
+\end{equation}
+Use the same integral domain for the ordinary part $V$ and a finite mean absolute $V$ expectation.
+Add the continuous density pairing below for $D$.
+Each proposed realization specifies its splitting.
+Count the distinct scalar distributions modulo constants, allowing any such admissible realization.
+The classification into points, segments and balls, including \eqref{eq:4}--\eqref{eq:6}, holds for this enlarged comparison class.
+In fact each answer is forced to equal a locally Rollnik function as a distribution.
+In the ordinary class the integrability tests remain those of \S\S 1 and 6.
+
+\textbf{The energy and local equation.} Polarize \eqref{eq:32} to obtain the continuous bilinear pairing $B_D$ on real $H^1$ factors, extended complex bilinearly.
+For the distributional term use $B_D(\sqrt\rho,\sqrt\rho)$.
+This gives a quadratic form on states and an affine expectation on ensembles.
+To see this, mollify $D$ with a smooth compact approximate identity.
+The mollifications are bounded functions for each fixed scale by \eqref{eq:32} on translates of a test and a cutoff.
+Their bilinear bounds are uniform by translation invariance, and they converge on all $H^1$ pairs by density.
+Thus their density integrals converge to the stated value.
+For each scale the quadratic and mixture identities hold by integration.
+Passage through a countable mixture uses the summable bound by a constant times mass plus magnetic kinetic energy from \S 2.2.
+For compactly supported variations, polarization also equals the usual sum of sliced form pairings.
+Indeed localize the other state to the support of the test with a smooth cutoff equal to one nearby and use the same mollified identities and local $H^1$ convergence of form pairings.
+This argument also shows that the value on a state admissible for two splittings agrees, by first passing to compact cutoffs and then exhausting space.
+For exhaustion the square roots of the cutoff densities converge in $H^1$.
+Here are details of that last continuity assertion.
+
+For a configuration cutoff $\eta_R$ equal to one on the ball of radius $R$, supported in the ball of radius $2R$, symmetric with derivative $O(1/R)$, write $f_R(x)$ for the corresponding first slice with the factor $\sqrt N$, and $f$ for the full slice.
+Then $f_R\to f$ and $(p_x+A)f_R\to(p_x+A)f$ in the global Hilbert-valued $L^2$ norms.
+For the norm derivative use the real part of the pairing of the unit slice with $i(p_x+A)f_R$, taking the unit slice zero where the slice vanishes.
+Along subsequences converging a.e. in the slice norm these unit slices converge off the zero set of $f$ and are bounded by one.
+On that zero set $(p_x+A)f=0$ a.e. by Sobolev locality, componentwise.
+Dominated convergence for the fixed limiting derivative and the $L^2$ convergence for the difference prove strong convergence of the norm derivatives, by the subsequence criterion.
+The argument includes ensembles by using a column.
+Thus compact approximation and the modal inequalities of \S 6 continue to apply for this splitting.
+
+The comparison of \S 4 still gives common occupations.
+The $D$ terms cancel by equality of the densities.
+Stationarity of the configuration currents follows directly by phase variation, which does not change any scalar term.
+The two states related by phase transfer therefore meet the hypotheses of the transport lemma of \S 3 for the individual marginal.
+This gives \eqref{eq:26} without using a scalar equation for either auxiliary state.
+After aligning, \eqref{eq:27} holds in local form pairings with
+\[
+h=v_1+|A_0+a_b|^2/2-U_0
+\]
+in place of $f$.
+This $h$ satisfies \eqref{eq:32} locally, by the local bounds on the ordinary summands.
+For each occupied vector the sum of these multiplication distributions acting on the vector equals $(c-L_b)\psi_\alpha\in L^2_{\rm loc}$.
+
+\textbf{Extract a measurable coefficient.} We give the contraction argument of Wu and Peng~\cite[\S 6]{WP} with this nonzero right hand side.
+Fix one occupation.
+Contract in all spectator variables with a countable total sequence of compact smooth spin tests to get $u_j\in H^1_{\rm loc}(\mathbb R^3)$.
+Include all first-spin components.
+Then
+\begin{equation}\label{eq:33}
+h u_j=F_j\in L^2_{\rm loc}.
+\end{equation}
+Indeed the spectator terms, moved to the other side, are continuous linear functionals on the local spectator $H^1$ space by slicing and polarization.
+Their evaluations are locally square integrable in $x$ by Fubini.
+The contracted right side has this property too.
+The $u_j$ have no common zero quasi-everywhere by \S 2 and the precise representative of the Hilbert-valued slice.
+For this last fact approximate the slice locally by smooth finite columns with rapidly summable $H^1$ errors.
+The capacity bound on superlevel sets of their norm differences gives convergence off sets of arbitrarily small capacity, identifying the norm and all countably many contractions simultaneously.
+
+Testing \eqref{eq:33} with smooth multiples of $u_i$ and using symmetry gives $F_j u_i=F_i u_j$ a.e.
+Hence there is a finite measurable $f$ a.e. with $F_j=f u_j$ for every $j$.
+Choose a smooth real cutoff $\beta$ between zero and one, zero below one and one above two.
+For $b_{jm}=\beta(m|u_j|)$, $m$ a positive integer,
+\begin{equation}\label{eq:34}
+h b_{jm}=f b_{jm}\in L^2_{\rm loc}.
+\end{equation}
+Test \eqref{eq:33} with $(b_{jm}/u_j)\phi$ for smooth compact $\phi$, extending the quotient by zero.
+This is a bounded smooth composition with bounded derivative.
+The transfer from $B_h(u_j,(b_{jm}/u_j)\phi)$ to $B_h(b_{jm},\phi)$ follows by smoothing $u_j$ in local $H^1$ and passing to the limit.
+Since $h$ is real, \eqref{eq:34} and the countable cover give a real $f$.
+
+In the full equation for \textbf{each} occupation multiply a smooth compact test by a product of these cutoffs, one per coordinate.
+It is an allowed $H^1$ test.
+In the active coordinate transfer its cutoff to $h$ by the identity $B_h(v,b_{jm}\phi)=B_h(b_{jm},v\phi)$ for a localized slice $v$ and smooth $\phi$.
+This follows first for smooth $v$ by approximation of $b_{jm}$, then for $H^1$ slices by approximating $v$ with $b_{jm}$ fixed.
+The other factors are bounded scalars on that slice.
+This step never requires that multiplication by an arbitrary bounded $H^1$ function preserve $H^1$.
+By \eqref{eq:34} the resulting equation is an equality of locally integrable functions with the product cutoff in front.
+The countable products cover up to null sets.
+This yields \eqref{eq:27} a.e. with the same measurable $f$ for the whole ensemble.
+
+\textbf{Orbit integrability.} If $b\ne0$ use cylindrical coordinates about its axis, away from the axis.
+On any bounded annular chart the exceptional polar set projects to a null set of radius-height pairs.
+Indeed integrate the one-dimensional supremum estimate over those pairs using the cylindrical volume element bounded above and below there.
+As in \S 3.4 a single smooth approximating subsequence for each $u_j$ identifies its continuous circular restriction with its quasi-continuous version on almost every circle.
+Do this countably.
+The $F_j$ restrict to $L^2$ on those circles by Fubini.
+On each good circle, finitely many of the $|u_j|$ have maximum bounded below by a positive constant, by compactness and absence of common zeros.
+Thus $f$ is $L^2$ on the circle by \eqref{eq:33}.
+Exhaust the charts.
+This proves exactly the trajectory integrability used in \eqref{eq:28}, without a local volume $L^1$ assumption on $f$.
+If $b=0$ the measurable additive identity already gives $f=c/N$.
+
+For $b\ne0$, \S 5 now applies.
+In a change of reference gauge $A_0\mapsto A_0+\nabla k$ to the angular gauges of that section, the coefficient in \eqref{eq:27} becomes $f+a_b\cdot\nabla k$ by the product rule.
+The transformed occupations are angular eigenvectors or invariant, so this new coefficient is constant by Fubini.
+It follows in either case that $f$ agrees a.e. with a locally bounded function in the original bounded gauge.
+
+\textbf{No residual distribution.} Now $h-f$ annihilates all $b_{jm}$ by \eqref{eq:34}.
+Off open sets of arbitrarily small capacity in a compact neighborhood of a given test $\phi$, all $u_j$ are continuous relative to the complement and have no common zero there.
+On the compact remainder of $\operatorname{supp}\phi$ choose finitely many of the strict inequalities $m|u_j|>2$ covering it.
+Put $B=1-\prod(1-b_{jm})$ over these choices, so $B=1$ there.
+The distribution $h-f$ annihilates $B$ against bounded compact $H^1$ tests by expanding the product and using \eqref{eq:34}.
+The product identities follow by uniformly bounded smooth approximation in $H^1$ and a.e., with the product rule and dominated convergence.
+Take a capacitary cutoff $\xi$ between zero and one equal to one on the open exceptional set with arbitrarily small $H^1$ norm.
+Then $(1-\xi)\phi=B(1-\xi)\phi$ a.e. and pairs to zero.
+Since $h-f\in H^{-1}_{\rm loc}$ and $\|\xi\phi\|_{H^1}\to0$, we obtain $h=f$ distributionally.
+This proves the same necessary potential formulas, including scalar uniqueness for fixed field.
+
+\textbf{Entire parameter range.} In the spherical case the finite second moment from \S 6 suffices for the ordinary realizations.
+For the axial case one must not infer absolute integrability of $C\cdot a_n$ just from a distributional expectation.
+Let $t_*\ne0$ be a second answer, normalized as in \eqref{eq:4} and split as $V_*+D_*$.
+For $s=t/t_*$ realize the candidate by the exact identity
+\begin{equation}\label{eq:35}
+v_t=(1-s)v_0+sV_*+\tfrac12 s(1-s)t_*^2|a_n|^2+sD_* .
+\end{equation}
+If the second answer was ordinary, the argument of \S 6 already suffices.
+Otherwise \eqref{eq:35} has an ordinary locally Rollnik part with finite absolute mean on the reference ensemble by \eqref{eq:26} and the common density.
+The distributional part satisfies \eqref{eq:32}.
+Magnetic admissibility follows from the same moment.
+On compact tests the form is $q_0+tL_n$.
+By compact approximation, \eqref{eq:5} holds and the same occupations minimize throughout the closed interval. This proves the extension.
+
+\section*{Scope of verification}
+The accompanying script checks finite rational examples of the multiplier bounds, normal harmonic factors, ranks in the masked comparison, current identities, rotations, sector inequalities, trap estimates, translations, scalar interpolation and the moment matrix.
+It also checks sampled reflection signs and extracted Hooke coefficients.
+The sign tests compare squared distances and the antisymmetry of two numerators.
+The coefficient tests compare the powers $-1,0,1$ in the reduced radial action.
+The Gaussian integral, the trace argument, regularity and absence of boundary flux are proved analytically.
+The script neither constructs a many-body ground state nor proves continuation, the capacity estimates, the Hardy-space and transport arguments, the distributional identities or any assertion over all angular modes.
+
+\section*{Author contributions and use of AI}
+Peiwei Wu and Qian Peng conceived the research program, shaped the mathematical framework and proof strategy, reviewed the manuscript, and take full responsibility for its content. AI assistants (Antigravity and Codex) contributed to proof exploration, verification scripting, and manuscript preparation and editing.
+
+\begin{thebibliography}{Tell}
+\raggedright
+\bibitem[AT]{AT} L. Ambrosio and D. Trevisan.
+\emph{Lecture notes on the DiPerna--Lions theory in abstract measure spaces}.
+\href{https://cvgmt.sns.it/media/doc/paper/2703/Toulouse_notes.pdf}{Toulouse notes}, Theorem~7.4.
+
+\bibitem[CV]{CV} K. Capelle and G. Vignale.
+\emph{Nonuniqueness and derivative discontinuities in density-functional theories for current-carrying and superconducting systems}.
+\arxiv{cond-mat/0110039}.
+
+\bibitem[KS]{KS} P. Koskela and E. Saksman.
+\emph{Pointwise characterizations of Hardy--Sobolev functions}.
+\arxiv{math/0611901}.
+
+\bibitem[L]{Lae} A. Laestadius.
+Counterexample for the density and physical current, Theorem~1.1.
+\arxiv{2612.22943}.
+
+\bibitem[LT]{LT} A. Laestadius and E. I. Tellgren.
+\emph{Density-wavefunction mapping in degenerate current-density-functional theory}.
+\arxiv{1801.09606}.
+
+\bibitem[PR]{Penz} M. Penz et al.
+\emph{The structure of the density-potential mapping. Part II. Including magnetic fields}.
+\arxiv{2303.01357}.
+
+\bibitem[Pu]{Pul} Pullagurla.
+Density and physical current, deposit description.
+\doi{10.5281/zenodo.25497362}.
+
+\bibitem[T]{Tell} E. I. Tellgren et al.
+Uniform fields and integrated current data, equation~(78) and Theorem~6.
+\arxiv{1709.10400}.
+
+\bibitem[WP]{WP}\label{predecessor} P. Wu and Q. Peng.
+\emph{Quasi-everywhere density positivity and Hohenberg--Kohn uniqueness for interacting Coulomb systems}.
+\doi{10.5281/zenodo.25679876}.
+\end{thebibliography}
+\end{document}

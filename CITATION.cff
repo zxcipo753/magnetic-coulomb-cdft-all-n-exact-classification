@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+type: software
+message: "Please cite the manuscript and accompanying verification code when using this work."
+title: "The fields compatible with a Coulomb density and a paramagnetic current"
+authors:
+  - family-names: "Wu"
+    given-names: "Peiwei"
+    orcid: "https://orcid.org/0009-0008-3096-1669"
+  - family-names: "Peng"
+    given-names: "Qian"
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+    email: "qianpeng@student.unimelb.edu.au"
+repository-code: "https://github.com/zxcipo753/magnetic-coulomb-cdft-all-n-exact-classification"
+keywords:
+  - "current-density functional theory"
+  - "Coulomb interaction"
+  - "magnetic inverse problems"
+  - "Sobolev capacity"
+  - "angular momentum"
