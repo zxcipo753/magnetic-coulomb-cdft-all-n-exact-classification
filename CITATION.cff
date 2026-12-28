@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 type: software
-version: "v2.0.0"
+version: "2.0.1"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25681234"

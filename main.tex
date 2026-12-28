@@ -1902,9 +1902,14 @@ The determinant calculations use prescribed comparison costs and the current mod
 Neither calculation supplies interacting eigenvalues or the weighted limit in \eqref{eq:spin-curl}.
 The construction of interacting ground states, continuation, capacity, the Hardy-space and transport arguments, distributional identities and bounds over all angular modes are analytic.
 
+\paragraph{Formalization.}
+An accompanying Stage-1 partial Lean~4 companion archive formalizes selected algebraic, measure-theoretic, finite magnetic/spin-graph translation, conditional fixed-spectrum, spin-curl, and probe steps in the namespace \texttt{MagneticCDFT} (293 public declarations, 35,390 exported declarations verified under Lean's standard axioms \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}).
+No Lean theorem starts from the full interacting Coulomb Hamiltonian or proves the complete classification; continuation, capacity, interacting ground states, Hardy-space and transport estimates, and continuum magnetic translations remain analytic.
+See \texttt{SCOPE.md} inside the companion archive for the exact statement map and hypotheses.
+
 \section*{Author contributions and use of AI}
-Peiwei Wu and Qian Peng conceived the research program, shaped the mathematical framework and proof strategy, and take responsibility for the content of the paper.
-AI assistants (Antigravity and Codex) contributed to proof exploration, verification scripting, and manuscript drafting.
+Peiwei Wu and Qian Peng conceived the research program, shaped the mathematical framework and proof strategy, reviewed and revised the manuscript and the Lean~4 formalization scope, and take responsibility for the content of the paper.
+AI assistants (Antigravity and Codex) contributed to proof exploration, Lean~4 formalization, verification scripting, and manuscript drafting.
 
 \clearpage
 \begin{thebibliography}{Tell}

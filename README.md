@@ -4,7 +4,7 @@ Peiwei Wu and Qian Peng · December 27, 2026
 Corresponding author — [Qian Peng](mailto:qianpeng@student.unimelb.edu.au)  
 [Zenodo concept DOI 10.5281/zenodo.25681234](https://doi.org/10.5281/zenodo.25681234) · [Repository](https://github.com/zxcipo753/magnetic-coulomb-cdft-all-n-exact-classification)
 
-[Paper](main.pdf) · [LaTeX source](main.tex) · [Exact finite checks](verify.py) · [Citation metadata](CITATION.cff)
+[Paper](main.pdf) · [LaTeX source](main.tex) · [Exact finite checks](verify.py) · [Lean 4 companion](https://github.com/zxcipo753/magnetic-coulomb-cdft-all-n-exact-classification/releases/download/v2.0.1/LEAN_BUNDLE.tar) · [Citation metadata](CITATION.cff)
 
 ## What the data determine
 
@@ -55,3 +55,7 @@ The script uses only the Python standard library and reads no data files. It run
 | Bounded-weight half-turn tests and two-probe kernels | 1,020 and 8,424 |
 
 The reflection tests compare squared distances and numerator signs. The Hooke tests compare coefficients in the reduced radial action. The determinant tests use comparison energies. Continuation, traces, capacity, transport, weighted integration by parts, interacting ground states and the bounds for infinitely many sectors rely on the analytic proofs.
+
+## Lean 4 formalization
+
+The v2.0.1 companion archive (`LEAN_BUNDLE.tar`) is a Stage-1 partial formalization in the namespace `MagneticCDFT` (293 public declarations, 35,390 exported declarations checked under Lean's standard axioms). It formalizes selected algebraic, measure-theoretic, finite magnetic/spin-graph translation, conditional fixed-spectrum, spin-curl, and probe steps; the full interacting Coulomb Hamiltonian, continuation, capacity, interacting ground states, and continuum magnetic translations remain analytic. See `LEAN_BUNDLE/SCOPE.md` for the full scope and replay instructions.
